@@ -1,10 +1,10 @@
 .banner {
 	background-image: linear-gradient(to bottom right, #DC143C, #333);
-	height: 120px;
+	height: 60px;
 }
 
 .banner img {
-	height: 100px;
+	height: 40px;
 	margin: 10px;
 }
 

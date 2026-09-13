@@ -271,19 +271,23 @@ iframe {
 }
 
 .pc12 {
-	background-image: url("../photos/lema_sketch.jpg");
-}
-
-.pc13 {
 	background-image: url("../photos/sadie_rendering.png");
 }
 
+.pc13 {
+	background-image: url("../photos/vp_example1.png");
+}
+
 .pc14 {
-	background-image: url("../photos/visualpfas_ss.png");
+	background-image: url("../photos/quiz_platform.png");
 }
 
 .pc15 {
-	background-image: url("../photos/lema_sketch.jpg");
+	background-image: url("../photos/quiz_platform.png");
+}
+
+.pc16 {
+	background-image: url("../photos/zombie_game.png");
 }
 
 .card h2 {
