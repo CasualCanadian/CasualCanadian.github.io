@@ -1,67 +1,134 @@
-<!DOCTYPE html>
-<html>
-	<head>
-		<meta charset="UTF-8">
-		<meta name="description" content="Squares Java game">
-		<meta name="author" content="Gabriel Carey">
-		<meta name="keywords" content="Java, Projects, Gabriel Carey, Squares, Java sockets">
-		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!DOCTYPE HTML>
+<head>
+	<meta charset="UTF-8">
+	<meta name="description" content="Squares game">
+	<meta name="author" content="Gabriel Carey">
+	<meta name="keywords" content="Engineering, Projects, Gabriel Carey, Software, Game design, Java, Java sockets, Multithreading">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-		<title>Squares</title>
+	<link rel="stylesheet" href="../styles/stylesheet.css">
+	<link rel="stylesheet" href="../styles/header-styles.css">
+	<link rel="stylesheet" href="../styles/footer-styles.css">
+	<link rel="stylesheet" href="../styles/card-styles.css">
+	<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
 
-		<link rel="stylesheet" href="../styles/projectstyles.css">
-		<link rel="stylesheet" href="../styles/stylesheet.css">
-		<link rel="stylesheet" href="../styles/header.css">
-		<link rel="stylesheet" href="../styles/footer.css">
-		<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
-		<link rel="icon" href="../icons/favicon.png">
-	</head>
-	<body>
-		<header>
-			<div class="banner">
-				<img src="../icons/favicon.png" alt="GC Icon">
-			</div>
+	<title>Squares</title>
+</head>
+<body>
+	<header>
+		<div class="content-wrapper">
+			<a class="logo" href="../index.html">Gabriel Carey<small>ENGINEERING PORTFOLIO</small></a>
 			<div class="navbar">
-				<ul class="navlist">
-					<li class="navlist_em"><a href="../index.html">Home</a></li>
-					<li class="navlist_em active"><a href="../projects.html">Projects</a></li>
-					<li class="navlist_em"><a href="../about.html">About Me</a></li>
+				<nav>
+					<ul class="nav-links">
+						<li><a href="../index.html">Home</a></li>
+						<li><a class="active" href="../projects.html">Projects</a></li>
+						<li><a href="../about.html">About</a></li>
+					</ul>
+				</nav>
+				<a href="javascript:void(0);" class="icon" onclick="toggleDropNav()">
+					<i class="fa fa-bars"></i>
+				</a>
+			</div>
+			<div class="dropdown">
+				<ul id="navDropdown" class="nav-links">
+					<li><a href="../index.html">Home</a></li>
+					<div class="break"></div>
+					<li><a class="active" href="../projects.html">Projects</a></li>
+					<div class="break"></div>
+					<li><a href="../about.html">About</a></li>
 				</ul>
 			</div>
-			<hr/>
-		</header>
-		<main>
-			<div class="project-heading">
+		</div>
+		<script>
+			function toggleDropNav() {
+			  var x = document.getElementById("navDropdown");
+			  if (x.className === "nav-links") {
+			    x.className += " drop";
+			  } else {
+			    x.className = "nav-links";
+			  }
+			}
+		</script>
+	</header>
+	<main>
+		<div class="content-wrapper">
+			<section class="project-header">
+				<a href="../projects.html">Projects / Squares</a>
+				<h4 class="subheader">SOFTWARE · NETWORKING · MULTITHREADING · JAVA</h4>
 				<h1>Squares</h1>
-				<hr>
-			</div>
-			<div class="project-description">
-				<center><img src="../photos/projects/squares/menu_dark.png"></center>
-				<p>This game is the spiritual successor to Java Zombies. I created it as my summative for my grade eleven computer science class. It used a lot of what I had learned from making Java Zombies, except it is more fleshed out and actually complete. However I wanted to go a step further and make a multiplayer game that could be played on different networks. Unfortunately, the scope was too large for that, but I was still able to make a LAN multiplayer game that is pretty fun with friends. The basic premise of the game is to eat other players and try to survive for as long as you can and get as many kills as you can. The game starts out with 50 bots, and each client that joins the server replaces a bot until the server is filled with actual players. With how the spawning works, sometimes bots can spawn right on top of you so it can be pretty difficult to survive.</p>
-
-				<center><iframe width="560" height="315" src="https://www.youtube.com/embed/O_CtHpYSjLU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></center>
-
-				<p>I also implemented several different settings that are commonly found in similar games. For example, you can switch between a dark and a light theme and set custom keybinds. The very last image is a Help screen that briefly explains how to play the game.</p>
-
-				<center><img src="../photos/projects/squares/menu_light.png"></center>
-				<center><img src="../photos/projects/squares/settings.png"></center>
-				<center><img src="../photos/projects/squares/keybinds.png"></center>
-				<center><img src="../photos/projects/squares/help.png"></center>
-			</div>
-		</main>
-		<footer>
-			<div class="footer-content">
-				<h3>Contact</h3>
-				<p>Email: gabe.timothy@gmail.com</p>
-				<ul class="socials">
-					<li><a href="https://www.youtube.com/channel/UCow53GnAa1fRBCm-3Q6ZQ3Q" target="_blank"><i class="fa fa-youtube-play"></i></a></li>
-					<li><a href="https://www.linkedin.com/in/gabriel-carey-121920252/" target="_blank"><i class="fa fa-linkedin-square"></i></a></li>
-					<li><a href="https://github.com/CasualCanadian" target="_blank"><i class="fa fa-github"></i></a></li>
-				</ul>
-			</div>
-			<div class="footer-end">
-				<p>copyright &copy;<script>document.write(new Date().getFullYear())</script> Gabriel Carey</p>
-			</div>
-		</footer>
-	</body>
-</html>
+				<p class="section-desc">A custom flow cytometer developed for AERO4842, <i>Spacecraft Design II</i>. Designed to detect micro-organisms in Europa's sub-surface ocean.</p>
+				<img src="../assets/squares_thumb.png" alt="Custom flow cytometer apparatus">
+			</section>
+			<section class="project-overview">
+				<div class="project-details">
+					<hr/>
+					<p class="tags">DATE</p>
+					<p>2020</p>
+					<p class="tags">FIELD</p>
+					<p>Software</p>
+					<p class="tags">CONCEPTS</p>
+					<p>Game design, networking, multithreading</p>
+					<p class="tags">TOOLS & TECHNOLOGIES</p>
+					<p>Java, Eclipse IDE, Java sockets</p>
+					<p class="tags">DOCUMENTATION</p>
+					<a href="https://github.com/CasualCanadian/squares" target="_blank">GitHub Repo</a>
+				</div>
+				<div class="project-sections">
+					<h3>Project overview</h3>
+					<p>Lorem ipsum adsnuhd basd bajsbd jawj dbajhsdv ja dwjh vasj hdvawdv asvd jgawdhg vasjgd vjawg dhawv dhgavd sjgvdjaw dja vduas vdagwvd  ugawvd uavsd as...</p>
+					<p><br>Lorem ipsum...</p>
+					<ul>
+						<li>Test</li>
+						<li>Test</li>
+						<li>Test</li>
+					</ul>
+					<p>Lorem ipsum...</p>
+					<h3>Engineering challenge</h3>
+					<p>Lorem ipsum...</p>
+					<img src="../assets/fc_thumb.jpg" alt="">
+					<h3>Design & development</h3>
+					<p>Lorem ipsum...</p>
+					<h3>Results</h3>
+					<p>Lorem ipsum...</p>
+				</div>
+			</section>
+			<hr class="section-break"/>
+			<section class="similar-projects">
+				<h2>More similar projects</h2>
+				<a class="button projects-page" href="../projects.html">All projects</a>
+				<div class="card-wrapper-small">
+					<a class="card" href="cpp-game-engine.html">
+						<div class="thumbnail cppzombie-thumb"></div>
+						<div class="card-content">
+							<p class="tags">SOFTWARE · GAME DEVELOPMENT · C++</p>
+							<h3 class="project-title">Custom C++ game engine</h3>
+							<p class="card-desc">A custom 2D game engine written in C++, using SFML. Implements collision checking, AI pathfinding, lighting.</p>
+						</div>
+					</a>
+					<a class="card" href="java-zombies.html">
+						<div class="thumbnail jzombies-thumb"></div>
+						<div class="card-content">
+							<p class="tags">SOFTWARE · GAME DEVELOPMENT · JAVA</p>
+							<h3 class="project-title">Java zombies</h3>
+							<p class="card-desc">A passion-project I was working on at the start of 2020 to help myself learn Java.</p>
+						</div>
+					</a>
+					<a class="card" href="visualpfas.html">
+						<div class="thumbnail vp-thumb"></div>
+						<div class="card-content">
+							<p class="tags">SOFTWARE · .NET DEVELOPMENT · MVVM · C#</p>
+							<h3 class="project-title">VisualPFAS</h3>
+							<p class="card-desc">Developed for EnSafe Inc., VisualPFAS enhances the visualization of PFAS and other chemicals at contaminated sites, converting raw data into simple visuals.</p>
+						</div>
+					</a>
+				</div>
+			</section>
+		</div>
+	</main>
+	<footer>
+		<div class="content-wrapper">
+			<p>Copyright &copy;<script>document.write(new Date().getFullYear())</script> Gabriel Carey</p>
+		</div>
+	</footer>
+</body>

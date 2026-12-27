@@ -1,174 +1,198 @@
-<!DOCTYPE html>
-<html>
-	<head>
-		<meta charset="UTF-8">
-		<meta name="description" content="Gabriel Carey's projects">
-		<meta name="author" content="Gabriel Carey">
-		<meta name="keywords" content="Engineering, Projects, Gabriel Carey">
-		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!DOCTYPE HTML>
+<head>
+	<meta charset="UTF-8">
+	<meta name="description" content="Gabriel Carey's project archive">
+	<meta name="author" content="Gabriel Carey">
+	<meta name="keywords" content="Engineering, Projects, Gabriel Carey, Aerospace, Electronics">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-		<title>Projects - Gabriel Carey</title>
+	<link rel="stylesheet" href="styles/stylesheet.css">
+	<link rel="stylesheet" href="styles/header-styles.css">
+	<link rel="stylesheet" href="styles/footer-styles.css">
+	<link rel="stylesheet" href="styles/card-styles.css">
+	<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
 
-		<link rel="stylesheet" href="styles/stylesheet.css">
-		<link rel="stylesheet" href="styles/header.css">
-		<link rel="stylesheet" href="styles/footer.css">
-		<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
-		<link rel="icon" href="icons/favicon.png">
-	</head>
-	<body>
-		<header>
-			<div class="banner">
-				<img src="icons/favicon.png" alt="GC Icon">
-			</div>
+	<title>Projects | Gabriel Carey</title>
+</head>
+<body>
+	<header>
+		<div class="content-wrapper">
+			<a class="logo" href="index.html">Gabriel Carey<small>ENGINEERING PORTFOLIO</small></a>
 			<div class="navbar">
-				<ul class="navlist">
-					<li class="navlist_em"><a href="index.html">Home</a></li>
-					<li class="navlist_em active"><a href="projects.html">Projects</a></li>
-					<li class="navlist_em"><a href="about.html">About Me</a></li>
+				<nav>
+					<ul class="nav-links">
+						<li><a href="index.html">Home</a></li>
+						<li><a class="active" href="projects.html">Projects</a></li>
+						<li><a href="about.html">About</a></li>
+					</ul>
+				</nav>
+				<a href="javascript:void(0);" class="icon" onclick="toggleDropNav()">
+					<i class="fa fa-bars"></i>
+				</a>
+			</div>
+			<div class="dropdown">
+				<ul id="navDropdown" class="nav-links">
+					<li><a href="index.html">Home</a></li>
+					<div class="break"></div>
+					<li><a class="active" href="projects.html">Projects</a></li>
+					<div class="break"></div>
+					<li><a href="about.html">About</a></li>
 				</ul>
 			</div>
-			<hr/>
-		</header>
-		<main>
-			<div class="projects-intro">
+		</div>
+		<script>
+			function toggleDropNav() {
+			  var x = document.getElementById("navDropdown");
+			  if (x.className === "nav-links") {
+			    x.className += " drop";
+			  } else {
+			    x.className = "nav-links";
+			  }
+			}
+		</script>
+	</header>
+	<main>
+		<div class="content-wrapper">
+			<section>
+				<h4 class="subheader">PROJECT ARCHIVE</h4>
 				<h1>Projects</h1>
-				<hr>
-				<br>
-				<center><img src="photos/jareds.jpg" alt="J.A.R.E.D.S at night" height="550"></center>
-				<p class="text">I've always believed that the best way of learning is by doing. That's why I always try to incorporate and apply whatever I've learned in the classroom to a real application.</p>
-				<p class="text">Most of the software and documentation for these projects can be found over on my <a href="https://github.com/CasualCanadian" target="_blank">GitHub</a> page. Certain repositories may appear private or incomplete as they are either a work in progress or are unavailable. If you have any questions, feel free to contact me at <i>gabe.timothy@gmail.com</i> or any of my other social media below.</p>
-				<p class="text">Note that the projects listed below are not necessarily in chronological order.</p>
-			</div>
-			<div class="projects-ss">
-				<h2>High School</h2>
-				<hr>
-				<section class="container">
-					<a href="projects/woodwork.html">
-						<div class="card">
-							<div class="card-image pc1"></div>
-							<h2>Woodworking</h2>
+				<p class="section-desc">A collection of all the engineering projects I've worked on to date. Projects range from software to hardware across various different disciplines.</p>
+				<div class="card-wrapper-large">
+					<a class="card" href="projects/coilgun.html">
+						<div class="thumbnail coilgun-thumb"></div>
+						<div class="card-content">
+							<p class="tags">ELECTRONICS · BALLISTICS</p>
+							<h3 class="project-title">Coilgun</h3>
+							<p class="card-desc">A semi-automatic coilgun that accelerates ferromagnetic projectiles using magnetic inductance.</p>
 						</div>
 					</a>
-					<a href="projects/zombies.html">
-						<div class="card">
-							<div class="card-image pc2"></div>
-							<h2>Zombies</h2>
+					<a class="card" href="projects/flow-cytometer.html">
+						<div class="thumbnail fc-thumb"></div>
+						<div class="card-content">
+							<p class="tags">AEROSPACE · ELECTRONICS · SIGNAL PROCESSING</p>
+							<h3 class="project-title">Europan flow cytometer</h3>
+							<p class="card-desc">A custom flow cytometer developed for AERO4842, <i>Spacecraft Design II</i>. Designed to detect micro-organisms in Europa's sub-surface ocean.</p>
 						</div>
 					</a>
-					<a href="projects/squares.html">
-						<div class="card">
-							<div class="card-image pc3"></div>
-							<h2>Squares</h2>
+					<a class="card" href="projects/visualpfas.html">
+						<div class="thumbnail vp-thumb"></div>
+						<div class="card-content">
+							<p class="tags">SOFTWARE · .NET DEVELOPMENT · MVVM · C#</p>
+							<h3 class="project-title">VisualPFAS</h3>
+							<p class="card-desc">Developed for EnSafe Inc., VisualPFAS enhances the visualization of PFAS and other chemicals at contaminated sites, converting raw data into simple visuals.</p>
 						</div>
 					</a>
-				</section>
-				<section class="container">
-					<a href="projects/ledcube-v1.html">
-						<div class="card">
-							<div class="card-image pc4"></div>
-							<h2>4x4x4 LED Cube v1</h2>
+					<a class="card" href="projects/cpp-game-engine.html">
+						<div class="thumbnail cppzombie-thumb"></div>
+						<div class="card-content">
+							<p class="tags">SOFTWARE · GAME DEVELOPMENT · C++</p>
+							<h3 class="project-title">Custom C++ game engine</h3>
+							<p class="card-desc">A custom 2D game engine written in C++, using SFML. Implements collision checking, AI pathfinding, lighting.</p>
 						</div>
 					</a>
-					<a href="projects/ledcube-v2.html">
-						<div class="card">
-							<div class="card-image pc5"></div>
-							<h2>4x4x4 LED Cube v2</h2>
+					<a class="card" href="projects/cusat-cdh.html">
+						<div class="thumbnail cusat-thumb"></div>
+						<div class="card-content">
+							<p class="tags">AEROSPACE · ELECTRONICS · FIRMWARE</p>
+							<h3 class="project-title">CuSAT capstone</h3>
+							<p class="card-desc">Work as part of the C&DH sub-team for Carleton University's ongoing CuSAT capstone.</p>
 						</div>
 					</a>
-					<a href="projects/visualcs.html">
-						<div class="card">
-							<div class="card-image pc6"></div>
-							<h2>VisualCS</h2>
+					<a class="card" href="projects/elearning-platform.html">
+						<div class="thumbnail elearn-thumb"></div>
+						<div class="card-content">
+							<p class="tags">SOFTWARE · WEB DESIGN · FULL-STACK DEVELOPMENT</p>
+							<h3 class="project-title">SERDP/ESTCP e-learning platform</h3>
+							<p class="card-desc">An E-Learning quiz platform developed for SERDP/ESTCP. Users can register and take quizzes to receive certificates of completion.</p>
 						</div>
 					</a>
-				</section>
-				<section class="container">
-					<a href="projects/sequence.html">
-						<div class="card">
-							<div class="card-image pc7"></div>
-							<h2>SEQUENCE</h2>
+					<a class="card" href="projects/led-cube-v2.html">
+						<div class="thumbnail lc-v2-thumb"></div>
+						<div class="card-content">
+							<p class="tags">SOFTWARE · ELECTRONICS · ARDUINO</p>
+							<h3 class="project-title">4x4x4 LED cube v2</h3>
+							<p class="card-desc">Improved design of my initial 2019 LED cube. Includes a 3D printed/acrylic enclosure.</p>
 						</div>
 					</a>
-					<a href="projects/jareds.html">
-						<div class="card">
-							<div class="card-image pc8"></div>
-							<h2>J.A.R.E.D.S</h2>
+					<a class="card" href="projects/aiaa-sadie.html">
+						<div class="thumbnail aiaa-thumb"></div>
+						<div class="card-content">
+							<p class="tags">AEROSPACE · CAD</p>
+							<h3 class="project-title">2024 AIAA design challenge</h3>
+							<p class="card-desc">Conceptual design for the 2024 AIAA challenge, an aircraft that can disperse sulfuric acid into the atmosphere to combat climate change.</p>
 						</div>
 					</a>
-					<a href="projects/hobbies.html">
-						<div class="card">
-							<div class="card-image pc9"></div>
-							<h2>Hobbies</h2>
+					<a class="card" href="projects/accu-pong.html">
+						<div class="thumbnail accupong-thumb"></div>
+						<div class="card-content">
+							<p class="tags">ELECTRONICS · FIRMWARE · PYTHON</p>
+							<h3 class="project-title">Accu-pong</h3>
+							<p class="card-desc">Designed for the AERO2001 term project. Delivers a ping-pong ball into a red solo cup in under 5 seconds.</p>
 						</div>
 					</a>
-				</section>
-			</div>
-			<div class="projects-ps">
-				<h2>And Everything After That</h2>
-				<hr>
-				<section class="container">
-					<a href="projects/jumpcounter.html">
-						<div class="card">
-							<div class="card-image pc10"></div>
-							<h2>Jump Counter</h2>
+					<a class="card" href="projects/jareds.html">
+						<div class="thumbnail jareds-thumb"></div>
+						<div class="card-content">
+							<p class="tags">ELECTRONICS · FIRMWARE · COMPUTER VISION</p>
+							<h3 class="project-title">J.A.R.E.D.S</h3>
+							<p class="card-desc">Grade 12 computer engineering summative project. A modified Nerf gun leveraging computer vision to automatically track and shoot targets.</p>
 						</div>
 					</a>
-					<a href="projects/accupong.html">
-						<div class="card">
-							<div class="card-image pc11"></div>
-							<h2>Accu-Pong Delivery</h2>
+					<a class="card" href="projects/visualcs.html">
+						<div class="thumbnail vcs-thumb"></div>
+						<div class="card-content">
+							<p class="tags">SOFTWARE · .NET DEVELOPMENT · C#</p>
+							<h3 class="project-title">VisualCS</h3>
+							<p class="card-desc">Grade 12 summative project. Developed for Porewater Solutions, uses site data to visualize chemical concentratations at contaminated sites.</p>
 						</div>
 					</a>
-					<a href="projects/SADIE.html">
-						<div class="card">
-							<div class="card-image pc12"></div>
-							<h2>SADIE-65</h2>
+					<a class="card" href="projects/nerf-mod-ii.html">
+						<div class="thumbnail nerf-thumb-2"></div>
+						<div class="card-content">
+							<p class="tags">ELECTRONICS</p>
+							<h3 class="project-title">Nerf mod II</h3>
+							<p class="card-desc">My second Nerf mod, with more involved electronics. Adjustable PWM rate of fire, LEDs, electronic safeties.</p>
 						</div>
 					</a>
-				</section>
-				<section class="container">
-					<a href="projects/visualpfas.html">
-						<div class="card">
-							<div class="card-image pc13"></div>
-							<h2>VisualPFAS</h2>
+					<a class="card" href="projects/nerf-mod-i.html">
+						<div class="thumbnail nerf-thumb-1"></div>
+						<div class="card-content">
+							<p class="tags">ELECTRONICS</p>
+							<h3 class="project-title">Nerf mod I</h3>
+							<p class="card-desc">My first successful Nerf mod. Involves a complete rewire, new motors, and a voltmeter.</p>
 						</div>
 					</a>
-					<a href="projects/lema.html">
-						<div class="card">
-							<div class="card-image pc14"></div>
-							<h2>Quiz Platform</h2>
+					<a class="card" href="projects/squares.html">
+						<div class="thumbnail squares-thumb"></div>
+						<div class="card-content">
+							<p class="tags">SOFTWARE · NETWORKING · MULTITHREADING · JAVA</p>
+							<h3 class="project-title">Squares</h3>
+							<p class="card-desc">Grade 11 computer science summative project. A multiplayer game implementing java sockets, multithreading, and what I learned from previous projects.</p>
 						</div>
 					</a>
-					<a href="projects/lema.html">
-						<div class="card">
-							<div class="card-image pc15"></div>
-							<h2>LED Cube v2</h2>
+					<a class="card" href="projects/java-zombies.html">
+						<div class="thumbnail jzombies-thumb"></div>
+						<div class="card-content">
+							<p class="tags">SOFTWARE · GAME DEVELOPMENT · JAVA</p>
+							<h3 class="project-title">Java zombies</h3>
+							<p class="card-desc">A passion-project I was working on at the start of 2020 to help myself learn Java.</p>
 						</div>
 					</a>
-				</section>
-				<section class="container">
-					<a href="projects/visualpfas.html">
-						<div class="card">
-							<div class="card-image pc16"></div>
-							<h2>Zombie Game</h2>
+					<a class="card" href="projects/led-cube-v1.html">
+						<div class="thumbnail lc-v1-thumb"></div>
+						<div class="card-content">
+							<p class="tags">SOFTWARE · ELECTRONICS · ARDUINO</p>
+							<h3 class="project-title">4x4x4 LED cube v1</h3>
+							<p class="card-desc">4x4x4 LED cube created for my grade 11 computer engineering summative project.</p>
 						</div>
 					</a>
-				</section>
-			</div>
-		</main>
-		<footer>
-			<div class="footer-content">
-				<h3>Contact</h3>
-				<p>Email: gabe.timothy@gmail.com</p>
-				<ul class="socials">
-					<li><a href="https://www.youtube.com/channel/UCow53GnAa1fRBCm-3Q6ZQ3Q" target="_blank"><i class="fa fa-youtube-play"></i></a></li>
-					<li><a href="https://www.linkedin.com/in/gabriel-carey-121920252/" target="_blank"><i class="fa fa-linkedin-square"></i></a></li>
-					<li><a href="https://github.com/CasualCanadian" target="_blank"><i class="fa fa-github"></i></a></li>
-				</ul>
-			</div>
-			<div class="footer-end">
-				<p>copyright &copy;<script>document.write(new Date().getFullYear())</script> Gabriel Carey</p>
-			</div>
-		</footer>
-	</body>
-</html>
+				</div>
+			</section>
+		</div>
+	</main>
+	<footer>
+		<div class="content-wrapper">
+			<p>Copyright &copy;<script>document.write(new Date().getFullYear())</script> Gabriel Carey</p>
+		</div>
+	</footer>
+</body>

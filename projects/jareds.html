@@ -1,86 +1,139 @@
-<!DOCTYPE html>
-<html>
-	<head>
-		<meta charset="UTF-8">
-		<meta name="description" content="J.A.R.E.D.S Project Description">
-		<meta name="author" content="Gabriel Carey">
-		<meta name="keywords" content="Engineering, Projects, Gabriel Carey, J.A.R.E.D.S, Nerf, Nerf mod">
-		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!DOCTYPE HTML>
+<head>
+	<meta charset="UTF-8">
+	<meta name="description" content="J.A.R.E.D.S">
+	<meta name="author" content="Gabriel Carey">
+	<meta name="keywords" content="Engineering, Projects, Gabriel Carey, Electronics, Computer engineering, JAREDS, Nerf mod, Computer vision">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-		<title>J.A.R.E.D.S</title>
+	<link rel="stylesheet" href="../styles/stylesheet.css">
+	<link rel="stylesheet" href="../styles/header-styles.css">
+	<link rel="stylesheet" href="../styles/footer-styles.css">
+	<link rel="stylesheet" href="../styles/card-styles.css">
+	<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
 
-		<link rel="stylesheet" href="../styles/projectstyles.css">
-		<link rel="stylesheet" href="../styles/stylesheet.css">
-		<link rel="stylesheet" href="../styles/header.css">
-		<link rel="stylesheet" href="../styles/footer.css">
-		<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
-		<link rel="icon" href="../icons/favicon.png">
-	</head>
-	<body>
-		<header>
-			<div class="banner">
-				<img src="../icons/favicon.png" alt="GC Icon">
-			</div>
+	<title>J.A.R.E.D.S</title>
+</head>
+<body>
+	<header>
+		<div class="content-wrapper">
+			<a class="logo" href="../index.html">Gabriel Carey<small>ENGINEERING PORTFOLIO</small></a>
 			<div class="navbar">
-				<ul class="navlist">
-					<li class="navlist_em"><a href="../index.html">Home</a></li>
-					<li class="navlist_em active"><a href="../projects.html">Projects</a></li>
-					<li class="navlist_em"><a href="../about.html">About Me</a></li>
+				<nav>
+					<ul class="nav-links">
+						<li><a href="../index.html">Home</a></li>
+						<li><a class="active" href="../projects.html">Projects</a></li>
+						<li><a href="../about.html">About</a></li>
+					</ul>
+				</nav>
+				<a href="javascript:void(0);" class="icon" onclick="toggleDropNav()">
+					<i class="fa fa-bars"></i>
+				</a>
+			</div>
+			<div class="dropdown">
+				<ul id="navDropdown" class="nav-links">
+					<li><a href="../index.html">Home</a></li>
+					<div class="break"></div>
+					<li><a class="active" href="../projects.html">Projects</a></li>
+					<div class="break"></div>
+					<li><a href="../about.html">About</a></li>
 				</ul>
 			</div>
-			<hr/>
-		</header>
-		<main>
-			<div class="project-heading">
+		</div>
+		<script>
+			function toggleDropNav() {
+			  var x = document.getElementById("navDropdown");
+			  if (x.className === "nav-links") {
+			    x.className += " drop";
+			  } else {
+			    x.className = "nav-links";
+			  }
+			}
+		</script>
+	</header>
+	<main>
+		<div class="content-wrapper">
+			<section class="project-header">
+				<a href="../projects.html">Projects / J.A.R.E.D.S</a>
+				<h4 class="subheader">ELECTRONICS · FIRMWARE · COMPUTER VISION</h4>
 				<h1>J.A.R.E.D.S</h1>
-				<hr>
-			</div>
-			<div class="project-description">
-				<center><img src="../photos/jareds.jpg"></center>
-				<p>This is probably the brain child and climax of my very not long high school career. J.A.R.E.D.S stands for <i>Just a Really Excessive Defense System</i>. Although now I realize that the words "Nerf" and "Defence" should probably not be used in the same sentence. J.A.R.E.D.S was designed for my grade 12 computer engineering course at the very last quadmester, fittingly right at the end of my high school career making for some pretty good memories. Anyways the basic idea behind it was to use a Nerf gun (or anything that shoots things really fast really) and mount it to an autonomous turret. I wanted to use this final project as a way of consolidating everything I had learned in high school up until this point-admittedly why the scope was far too large for the course.</p>
-				<p>There are two main components: the gun, and the turret. The gun used was an overpriced Nerf gun that I modified to shoot a lot faster and harder. Really all this involved was rewiring the internals with better, thicker wire, replacing some of the motors, using MOSFETs to drive said motors, and replacing the trigger switches. As extra QoL features I implemented a 128x64 OLED display, with a quadrature rotary encoder with a push button to control the input. A PWM circuit with a potentiometer to adjust the duty cycle was added to control the rate of fire (The built in PWM signal generator from the Arduino GPIO was also used to control the output power, for a fun mode and a child friendly mode). A voltmeter was added to display the current voltage of the battery and cooling fans were installed on both sides surrounding each motor. Most importantly, LEDs were installed along the top of the hopper. The entire gun was powered off of a 5000mAh 3s LiPo battery, and the electronics were all controlled using an Arduino Nano.</p>
-				<p>The second component, the turret, was created using wood as the main structural component, and servos were used to control the positioning. Extremely poor judgement led to some problems down the road resulting in the turret not funcioning as intended. The plan to automate the turret was to mount a camera to the front of the Nerf gun. This camera would be connected to a Raspberry Pi 4B+ connected via USB 2.0 Type A. A Python script using OpenCV would scan for people/movement and act accordingly. The Raspberry Pi would then be connected to a secondary Arduino Nano mounted on the turret which would drive the servo motors, and was interfaced with the main gun system Arduino Nano via USB. The latter microcontroller autonomously controlled the firing of the gun. I won't go into full detail of the systems here, but for more information you can check out the hardware requirements specifications document <a href="../documentation/HardwareRequirementsSpecs_J.A.R.E.D.S.pdf" target="_blank">here</a> preliminary design document <a href="../documentation/J.A.R.E.D.S_PDD.pdf" target="_blank">here</a></p>.
-				<p>As required by the course, I kept a journal log of everything that I did during the project. It got to be about 107 pages by the end. Unfortunately that was on my own school account, which has since been deleted by the school board shortly after I graduated.</p>
-				<p>To simplify things, here is a basic block diagram and schematic explaining the circuit, it should be fairly self-explanatory.</p>
-				<center><img src="../photos/projects/jareds/J.A.R.E.D.S_BlockDiagram.png"></center>
-				<center><img src="../photos/projects/jareds/J.A.R.E.D.S_schem.png"></center>
-				<p>Here are some of the early concepts for the turret design. Below that are the final design I selected and a 3D printed model to a get an idea for the scale.</p>
-				<center><img src="../photos/projects/jareds/turrent_concept.jpg"></center>
-				<center><img src="../photos/projects/jareds/final_turret.jpg"></center>
-				<center><img src="../photos/projects/jareds/turret_model.jpg"></center>
-				<p>Here are some of the circuits I designed and soldered to some protoboards. Below that are some assemblies of the Nerf gun and all of the internals.</p>
-				<center><img src="../photos/projects/jareds/circuits.jpg"></center>
-				<center><img src="../photos/projects/jareds/prototype.jpg"></center>
-				<center><img src="../photos/projects/jareds/connections.jpg"></center>
-				<center><img src="../photos/projects/jareds/led_demo.jpg"></center>
-				<center><img src="../photos/projects/jareds/assembly.jpg"></center>
-				<p>Here's a video of J.A.R.E.D.S properly starting up for the very first time. Initially I actually wanted to include a buzzer as a startup sound. Thank goodness I came to my senses on that one.</p>
-				<center><video src="../videos/jareds_startup.mov" poster ="../videos/thumbnails/jareds_startup_thumb.png" controls>J.A.R.E.D.S starting up</video></center>
-				<center><img src="../photos/projects/jareds/clean_assembly.jpg"></center>
-				<p>Here are the circuit housing and camera mount designs that I created and 3D printed. The circuit housing block was made to store all of the circuit boards and battery neatly, as well as to manage all of the wires. I later added an acrylic panel to protect the circuits from impact/scratches.</p>
-				<center><img src="../photos/projects/jareds/circuit_housing.jpg"></center>
-				<center><img src="../photos/projects/jareds/camera_mount.jpg"></center>
-				<center><img src="../photos/projects/jareds/teardown.jpg"></center>
-				<center><img src="../photos/projects/jareds/cross-section.jpg"></center>
-				<center><img src="../photos/jareds.jpg"></center>
-				<center><img src="../photos/projects/jareds/turret_assembly.jpg"></center>
-				<p>This is how I was able to program the Arduino directly from my computer without having to remove the acrylic panel and Arduino Nano everytime I wanted to make a change. There is a small cutout for the USB cable directly behind the Arduino Nano for easy access to the USB port.
-				<center><img src="../photos/projects/jareds/usb_interface.jpg"></center>
-			</div>
-		</main>
-		<footer>
-			<div class="footer-content">
-				<h3>Contact</h3>
-				<p>Email: gabe.timothy@gmail.com</p>
-				<ul class="socials">
-					<li><a href="https://www.youtube.com/channel/UCow53GnAa1fRBCm-3Q6ZQ3Q" target="_blank"><i class="fa fa-youtube-play"></i></a></li>
-					<li><a href="https://www.linkedin.com/in/gabriel-carey-121920252/" target="_blank"><i class="fa fa-linkedin-square"></i></a></li>
-					<li><a href="https://github.com/CasualCanadian" target="_blank"><i class="fa fa-github"></i></a></li>
-				</ul>
-			</div>
-			<div class="footer-end">
-				<p>copyright &copy;<script>document.write(new Date().getFullYear())</script> Gabriel Carey</p>
-			</div>
-		</footer>
-	</body>
-</html>
+				<p class="section-desc">Grade 12 computer engineering summative project. A modified Nerf gun leveraging computer vision to automatically track and shoot targets.</p>
+				<img src="../assets/jareds_thumb.jpg" alt="Image of J.A.R.E.D.S with lights">
+			</section>
+			<section class="project-overview">
+				<div class="project-details">
+					<hr/>
+					<p class="tags">DATE</p>
+					<p>2021</p>
+					<p class="tags">FIELD</p>
+					<p>Electronics</p>
+					<p class="tags">CONCEPTS</p>
+					<p>Mechatronics, computer vision</p>
+					<p class="tags">TOOLS & TECHNOLOGIES</p>
+					<p>Arduino, Python, Raspberry Pi, woodworking, 3D printing</p>
+					<p class="tags">DOCUMENTATION</p>
+					<a href="../documents/jareds/timeline.pdf" target="_blank">Timeline</a>
+					<a href="../documents/jareds/schematic.pdf" target="_blank">Schematic</a>
+					<a href="../documents/jareds/block-diagram.pdf" target="_blank">Block diagram</a>
+					<a href="../documents/jareds/hardware-specs.pdf" target="_blank">Hardware requirements</a>
+					<a href="../documents/jareds/pdd.pdf" target="_blank">Preliminary design document</a>
+					<a href="https://github.com/CasualCanadian/jareds" target="_blank">GitHub Repo</a>
+				</div>
+				<div class="project-sections">
+					<h3>Project overview</h3>
+					<p>Lorem ipsum adsnuhd basd bajsbd jawj dbajhsdv ja dwjh vasj hdvawdv asvd jgawdhg vasjgd vjawg dhawv dhgavd sjgvdjaw dja vduas vdagwvd  ugawvd uavsd as...</p>
+					<p><br>Lorem ipsum...</p>
+					<ul>
+						<li>Test</li>
+						<li>Test</li>
+						<li>Test</li>
+					</ul>
+					<p>Lorem ipsum...</p>
+					<h3>Engineering challenge</h3>
+					<p>Lorem ipsum...</p>
+					<img src="../assets/fc_thumb.jpg" alt="">
+					<h3>Design & development</h3>
+					<p>Lorem ipsum...</p>
+					<h3>Results</h3>
+					<p>Lorem ipsum...</p>
+				</div>
+			</section>
+			<hr class="section-break"/>
+			<section class="similar-projects">
+				<h2>More similar projects</h2>
+				<a class="button projects-page" href="../projects.html">All projects</a>
+				<div class="card-wrapper-small">
+					<a class="card" href="flow-cytometer.html">
+						<div class="thumbnail fc-thumb"></div>
+						<div class="card-content">
+							<p class="tags">AEROSPACE · ELECTRONICS · SIGNAL PROCESSING</p>
+							<h3 class="project-title">Europan flow cytometer</h3>
+							<p class="card-desc">A custom flow cytometer developed for AERO4842, <i>Spacecraft Design II</i>. Designed to detect micro-organisms in Europa's sub-surface ocean.</p>
+						</div>
+					</a>
+					<a class="card" href="accu-pong.html">
+						<div class="thumbnail accupong-thumb"></div>
+						<div class="card-content">
+							<p class="tags">ELECTRONICS · FIRMWARE · PYTHON</p>
+							<h3 class="project-title">Accu-pong</h3>
+							<p class="card-desc">Designed for the AERO2001 term project. Delivers a ping-pong ball into a red solo cup in under 5 seconds.</p>
+						</div>
+					</a>
+					<a class="card" href="led-cube-v2.html">
+						<div class="thumbnail lc-v2-thumb"></div>
+						<div class="card-content">
+							<p class="tags">SOFTWARE · ELECTRONICS · ARDUINO</p>
+							<h3 class="project-title">4x4x4 LED cube v2</h3>
+							<p class="card-desc">Improved design of my initial 2019 LED cube. Includes a 3D printed/acrylic enclosure.</p>
+						</div>
+					</a>
+				</div>
+			</section>
+		</div>
+	</main>
+	<footer>
+		<div class="content-wrapper">
+			<p>Copyright &copy;<script>document.write(new Date().getFullYear())</script> Gabriel Carey</p>
+		</div>
+	</footer>
+</body>

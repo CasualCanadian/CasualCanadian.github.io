@@ -1,88 +1,89 @@
-<!DOCTYPE html>
-<html>
-	<head>
-		<meta charset="UTF-8">
-		<meta name="description" content="About Gabriel Carey">
-		<meta name="author" content="Gabriel Carey">
-		<meta name="keywords" content="Engineering, Projects, Gabriel Carey">
-		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!DOCTYPE HTML>
+<head>
+	<meta charset="UTF-8">
+	<meta name="description" content="About Gabriel Carey">
+	<meta name="author" content="Gabriel Carey">
+	<meta name="keywords" content="Engineering, Projects, Gabriel Carey, Aerospace, Electronics">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-		<title>About - Gabriel Carey</title>
+	<link rel="stylesheet" href="styles/stylesheet.css">
+	<link rel="stylesheet" href="styles/header-styles.css">
+	<link rel="stylesheet" href="styles/footer-styles.css">
+	<link rel="stylesheet" href="styles/card-styles.css">
+	<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
 
-		<link rel="stylesheet" href="styles/stylesheet.css">
-		<link rel="stylesheet" href="styles/header.css">
-		<link rel="stylesheet" href="styles/footer.css">
-		<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
-		<link rel="icon" href="icons/favicon.png">
-	</head>
-	<body>
-		<header>
-			<div class="banner">
-				<img src="icons/favicon.png" alt="GC Icon">
-			</div>
+	<title>About | Gabriel Carey</title>
+</head>
+<body>
+	<header>
+		<div class="content-wrapper">
+			<a class="logo" href="index.html">Gabriel Carey<small>ENGINEERING PORTFOLIO</small></a>
 			<div class="navbar">
-				<ul class="navlist">
-					<li class="navlist_em"><a href="index.html">Home</a></li>
-					<li class="navlist_em"><a href="projects.html">Projects</a></li>
-					<li class="navlist_em active"><a href="about.html">About Me</a></li>
+				<nav>
+					<ul class="nav-links">
+						<li><a href="index.html">Home</a></li>
+						<li><a href="projects.html">Projects</a></li>
+						<li><a class="active" href="about.html">About</a></li>
+					</ul>
+				</nav>
+				<a href="javascript:void(0);" class="icon" onclick="toggleDropNav()">
+					<i class="fa fa-bars"></i>
+				</a>
+			</div>
+			<div class="dropdown">
+				<ul id="navDropdown" class="nav-links">
+					<li><a href="index.html">Home</a></li>
+					<div class="break"></div>
+					<li><a href="projects.html">Projects</a></li>
+					<div class="break"></div>
+					<li><a class="active" href="about.html">About</a></li>
 				</ul>
 			</div>
-			<hr/>
-		</header>
-		<main>
-			<div class="about-intro">
-				<h1>About Me</h1>
-				<hr>
-				<br>
-				<center><img src="photos/pfp3.jpg" width="250px" alt="Me"></center>
-				<p class="nametag">Gabriel Carey</p>
-				<p class="text">I'm a <script>document.write(new Date().getFullYear()-2004)</script> year old from Ontario currently studying Aerospace engineering at Carleton University. Ever since high-school I've developed a passion for designing and making things, be it software, electrical, mechanical, or a mix of everything. I like to be well-rounded, so I tend to self-teach myself the sciences and engineering disciplines outside of my degree. Feel free to check out my <a href="https://www.linkedin.com/in/gabriel-carey-121920252/" target="_blank">LinkedIn</a> profile.</p>
-				<p class="text">I attended high school at Earl of March Secondary School from 2017-2021. In the 10th grade I took a computer science elective which was my first time ever programming anything other than an MC command block. Starting literally from Scratch, this is where I started taking an interest in software development and programming. In the 11th grade I took a basic computer engineering course that properly introduced me to simple electric circuits, piquing my interest in something other than programming. Ever since then I've continued to learn a little bit about everything.</p>
-
-				<section class="container">
-					<div class="card">
-						<div class="card-image ac1"></div>
-						<h2>Education</h2>
-						<p><b>E.o.M Secondary School</b></p>
-						<h6>OSSD</h6>
-						<h6>(2015-2021)</h6>
-						<p> </p>
-						<p><b>Carleton University</b></p>
-						<h6>BEng - Computer Systems Engineering</h6>
-						<h6>(2021-2022)</h6>
-						<p> </p>
-						<p><b>Carleton University</b></p>
-						<h6>BEng - Aerospace Engineering</h6>
-						<h6>(2022-present)</h6>
-						<p> </p>
-						<p> </p>
-						<p> </p>
-					</div>
-				</section>
-
-				<p class="text">asd</p>
-			</div>
-			<div class="about-end">
-				<!--<center><iframe width="560" height="315" src="https://www.youtube.com/embed/PPKLA_vhti8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></center>-->
-				<center><video width="200px" src="videos/350bench.mp4" controls>350lb Bench Press</video></center>
-			</div>
-			<div class="about-end">
-				<p class="text">asd</p>
-			</div>
-		</main>
-		<footer>
-			<div class="footer-content">
-				<h3>Contact</h3>
-				<p>Email: gabe.timothy@gmail.com</p>
-				<ul class="socials">
-					<li><a href="https://www.youtube.com/channel/UCow53GnAa1fRBCm-3Q6ZQ3Q" target="_blank"><i class="fa fa-youtube-play"></i></a></li>
-					<li><a href="https://www.linkedin.com/in/gabriel-carey-121920252/" target="_blank"><i class="fa fa-linkedin-square"></i></a></li>
-					<li><a href="https://github.com/CasualCanadian" target="_blank"><i class="fa fa-github"></i></a></li>
-				</ul>
-			</div>
-			<div class="footer-end">
-				<p>copyright &copy;<script>document.write(new Date().getFullYear())</script> Gabriel Carey</p>
-			</div>
-		</footer>
-	</body>
-</html>
+		</div>
+		<script>
+			function toggleDropNav() {
+			  var x = document.getElementById("navDropdown");
+			  if (x.className === "nav-links") {
+			    x.className += " drop";
+			  } else {
+			    x.className = "nav-links";
+			  }
+			}
+		</script>
+	</header>
+	<main>
+		<div class="content-wrapper">
+			<section class="about-intro">
+				<img src="assets/extra/pfp.jpg" alt="Picture of Gabriel Carey">
+				<div class="about-content">
+					<h4 class="subheader">ABOUT ME</h4>
+					<h1>Hey, I'm Gabe</h1>
+					<p>I'm a student at Carleton University studying Aerospace engineering. I'm interested in all things engineering, particularly aerospace and mechatronics. I started my university degree in computer systems engineering, then eventually made the decision to switch to aerospace after my first year.<br></p>
+					<p>I built this website to serve as a repository for all of my past and current projects — a place for me to show off my work and keep track of all the documentation that I have available.<br></p>
+					<p>If you have any questions about any of my work, you can reach me at <b>gabe.timothy@gmail.com</b>. If you would like to take a look at some of the code, I have several public repositories on <a href="https://github.com/CasualCanadian" target="_blank">GitHub</a>. I've also uploaded some videos to my <a href="https://www.youtube.com/@garagerobotics8303" target="_blank">YouTube channel</a> covering a few projects, so feel free to take a look!</p>
+				</div>
+			</section>
+			<section>
+				<hr/>
+				<h2>Beyond engineering</h2>
+				<p>Finding balance in life between work and hobbies is important, especially when you have so many of them. Some of my hobbies include swimming, weightlifting, calisthenics, motorcycles, video games, cooking, baking, guitar/bass, Rubik's cubes... and you get the point. Additionally, I'm also on the university swim team and the bassist for a local Ottawa band - The Major Turns - check us out! Here's a brief look at what my other life looks like:</p>
+				<div class="hobby-grid">
+					<img class="hobby-img" src="assets/extra/dog.jpg" style="grid-area: img-1">
+					<img class="hobby-img" src="assets/extra/computer.jpg" style="grid-area: img-2">
+					<img class="hobby-img" src="assets/extra/calisthenics.png" style="grid-area: img-3">
+					<img class="hobby-img" src="assets/extra/bass.jpg" style="grid-area: img-4">
+					<img class="hobby-img" src="assets/extra/moto.jpg" style="grid-area: img-5">
+					<img class="hobby-img" src="assets/extra/bench.png" style="grid-area: img-6">
+					<img class="hobby-img" src="assets/extra/swim.jpg" style="grid-area: img-7">
+					<img class="hobby-img" src="assets/extra/apple_pie.jpg" style="grid-area: img-8">
+					<img class="hobby-img" src="assets/extra/coc.png" style="grid-area: img-9">
+				</div>
+			</section>
+		</div>
+	</main>
+	<footer>
+		<div class="content-wrapper">
+			<p>Copyright &copy;<script>document.write(new Date().getFullYear())</script> Gabriel Carey</p>
+		</div>
+	</footer>
+</body>

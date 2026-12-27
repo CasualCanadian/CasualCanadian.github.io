@@ -1,60 +1,132 @@
-<!DOCTYPE html>
-<html>
-	<head>
-		<meta charset="UTF-8">
-		<meta name="description" content="VisualPFAS">
-		<meta name="author" content="Gabriel Carey">
-		<meta name="keywords" content="Engineering, Projects, Gabriel Carey, VisualPFAS, PFAS, Porewater Solutions, Software">
-		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!DOCTYPE HTML>
+<head>
+	<meta charset="UTF-8">
+	<meta name="description" content="VisualPFAS">
+	<meta name="author" content="Gabriel Carey">
+	<meta name="keywords" content="Engineering, Projects, Gabriel Carey, VisualPFAS, PFAS, .NET, C#">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-		<title>VisualPFAS</title>
+	<link rel="stylesheet" href="../styles/stylesheet.css">
+	<link rel="stylesheet" href="../styles/header-styles.css">
+	<link rel="stylesheet" href="../styles/footer-styles.css">
+	<link rel="stylesheet" href="../styles/card-styles.css">
+	<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
 
-		<link rel="stylesheet" href="../styles/projectstyles.css">
-		<link rel="stylesheet" href="../styles/stylesheet.css">
-		<link rel="stylesheet" href="../styles/header.css">
-		<link rel="stylesheet" href="../styles/footer.css">
-		<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
-		<link rel="icon" href="../icons/favicon.png">
-	</head>
-	<body>
-		<header>
-			<div class="banner">
-				<img src="../icons/favicon.png" alt="GC Icon">
-			</div>
+	<title>VisualPFAS</title>
+</head>
+<body>
+	<header>
+		<div class="content-wrapper">
+			<a class="logo" href="../index.html">Gabriel Carey<small>ENGINEERING PORTFOLIO</small></a>
 			<div class="navbar">
-				<ul class="navlist">
-					<li class="navlist_em"><a href="../index.html">Home</a></li>
-					<li class="navlist_em active"><a href="../projects.html">Projects</a></li>
-					<li class="navlist_em"><a href="../about.html">About Me</a></li>
+				<nav>
+					<ul class="nav-links">
+						<li><a href="../index.html">Home</a></li>
+						<li><a class="active" href="../projects.html">Projects</a></li>
+						<li><a href="../about.html">About</a></li>
+					</ul>
+				</nav>
+				<a href="javascript:void(0);" class="icon" onclick="toggleDropNav()">
+					<i class="fa fa-bars"></i>
+				</a>
+			</div>
+			<div class="dropdown">
+				<ul id="navDropdown" class="nav-links">
+					<li><a href="../index.html">Home</a></li>
+					<div class="break"></div>
+					<li><a class="active" href="../projects.html">Projects</a></li>
+					<div class="break"></div>
+					<li><a href="../about.html">About</a></li>
 				</ul>
 			</div>
-			<hr/>
-		</header>
-		<main>
-			<div class="project-heading">
+		</div>
+		<script>
+			function toggleDropNav() {
+			  var x = document.getElementById("navDropdown");
+			  if (x.className === "nav-links") {
+			    x.className += " drop";
+			  } else {
+			    x.className = "nav-links";
+			  }
+			}
+		</script>
+	</header>
+	<main>
+		<div class="content-wrapper">
+			<section class="project-header">
+				<a href="../projects.html">Projects / VisualPFAS</a>
+				<h4 class="subheader">SOFTWARE · .NET DEVELOPMENT · MVVM · C#</h4>
 				<h1>VisualPFAS</h1>
-				<hr>
-			</div>
-			<div class="project-description">
-				<center><img src="../photos/visualpfas_ss.png"></center>
-				<p><a href="https://www.porewater.com/software_visualpfas.html" target="blank">VisualPFAS</a> is the successor to SEQUENCE developed by <a href="https://www.porewater.com/" target="blank">Porewater Solutions</a>.</p>
-				<center><img src="../photos/projects/visualpfas/rd_sample.jpg"></center>
-				<center><img src="../photos/projects/visualpfas/rd_sample2.jpg"></center>
-			</div>
-		</main>
-		<footer>
-			<div class="footer-content">
-				<h3>Contact</h3>
-				<p>Email: gabe.timothy@gmail.com</p>
-				<ul class="socials">
-					<li><a href="https://www.youtube.com/channel/UCow53GnAa1fRBCm-3Q6ZQ3Q" target="_blank"><i class="fa fa-youtube-play"></i></a></li>
-					<li><a href="https://www.linkedin.com/in/gabriel-carey-121920252/" target="_blank"><i class="fa fa-linkedin-square"></i></a></li>
-					<li><a href="https://github.com/CasualCanadian" target="_blank"><i class="fa fa-github"></i></a></li>
-				</ul>
-			</div>
-			<div class="footer-end">
-				<p>copyright &copy;<script>document.write(new Date().getFullYear())</script> Gabriel Carey</p>
-			</div>
-		</footer>
-	</body>
-</html>
+				<p class="section-desc">Developed for EnSafe Inc., VisualPFAS enhances the visualization of PFAS and other chemicals at contaminated sites, converting raw data into simple visuals.</p>
+				<img src="../assets/vp_thumb.png" alt="Screenshot of VisualPFAS software">
+			</section>
+			<section class="project-overview">
+				<div class="project-details">
+					<hr/>
+					<p class="tags">DATE</p>
+					<p>2023-current</p>
+					<p class="tags">FIELD</p>
+					<p>Software</p>
+					<p class="tags">CONCEPTS</p>
+					<p>Software development, data visualization, MVVM</p>
+					<p class="tags">TOOLS & TECHNOLOGIES</p>
+					<p>C#, .NET, ArcGIS, Visual Studio</p>
+				</div>
+				<div class="project-sections">
+					<h3>Project overview</h3>
+					<p>Lorem ipsum adsnuhd basd bajsbd jawj dbajhsdv ja dwjh vasj hdvawdv asvd jgawdhg vasjgd vjawg dhawv dhgavd sjgvdjaw dja vduas vdagwvd  ugawvd uavsd as...</p>
+					<p><br>Lorem ipsum...</p>
+					<ul>
+						<li>Test</li>
+						<li>Test</li>
+						<li>Test</li>
+					</ul>
+					<p>Lorem ipsum...</p>
+					<h3>Engineering challenge</h3>
+					<p>Lorem ipsum...</p>
+					<img src="../assets/fc_thumb.jpg" alt="">
+					<h3>Design & development</h3>
+					<p>Lorem ipsum...</p>
+					<h3>Results</h3>
+					<p>Lorem ipsum...</p>
+				</div>
+			</section>
+			<hr class="section-break"/>
+			<section class="similar-projects">
+				<h2>More similar projects</h2>
+				<a class="button projects-page" href="../projects.html">All projects</a>
+				<div class="card-wrapper-small">
+					<a class="card" href="cpp-game-engine.html">
+						<div class="thumbnail cppzombie-thumb"></div>
+						<div class="card-content">
+							<p class="tags">SOFTWARE · GAME DEVELOPMENT · C++</p>
+							<h3 class="project-title">Custom C++ game engine</h3>
+							<p class="card-desc">A custom 2D game engine written in C++, using SFML. Implements collision checking, AI pathfinding, lighting.</p>
+						</div>
+					</a>
+					<a class="card" href="visualcs.html">
+						<div class="thumbnail vcs-thumb"></div>
+						<div class="card-content">
+							<p class="tags">SOFTWARE · .NET DEVELOPMENT · C#</p>
+							<h3 class="project-title">VisualCS</h3>
+							<p class="card-desc">Grade 12 summative project. Developed for Porewater Solutions, uses site data to visualize chemical concentratations at contaminated sites.</p>
+						</div>
+					</a>
+					<a class="card" href="squares.html">
+						<div class="thumbnail squares-thumb"></div>
+						<div class="card-content">
+							<p class="tags">SOFTWARE · NETWORKING · MULTITHREADING · JAVA</p>
+							<h3 class="project-title">Squares</h3>
+							<p class="card-desc">Grade 11 computer science summative project. A multiplayer game implementing java sockets, multithreading, and what I learned from previous projects.</p>
+						</div>
+					</a>
+				</div>
+			</section>
+		</div>
+	</main>
+	<footer>
+		<div class="content-wrapper">
+			<p>Copyright &copy;<script>document.write(new Date().getFullYear())</script> Gabriel Carey</p>
+		</div>
+	</footer>
+</body>

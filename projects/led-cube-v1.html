@@ -1,0 +1,134 @@
+<!DOCTYPE HTML>
+<head>
+	<meta charset="UTF-8">
+	<meta name="description" content="4x4x4 LED cube">
+	<meta name="author" content="Gabriel Carey">
+	<meta name="keywords" content="Engineering, Projects, Gabriel Carey, Electronics, LED cube, Multiplexing, Arduino">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<link rel="stylesheet" href="../styles/stylesheet.css">
+	<link rel="stylesheet" href="../styles/header-styles.css">
+	<link rel="stylesheet" href="../styles/footer-styles.css">
+	<link rel="stylesheet" href="../styles/card-styles.css">
+	<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+
+	<title>4x4x4 LED cube v1</title>
+</head>
+<body>
+	<header>
+		<div class="content-wrapper">
+			<a class="logo" href="../index.html">Gabriel Carey<small>ENGINEERING PORTFOLIO</small></a>
+			<div class="navbar">
+				<nav>
+					<ul class="nav-links">
+						<li><a href="../index.html">Home</a></li>
+						<li><a class="active" href="../projects.html">Projects</a></li>
+						<li><a href="../about.html">About</a></li>
+					</ul>
+				</nav>
+				<a href="javascript:void(0);" class="icon" onclick="toggleDropNav()">
+					<i class="fa fa-bars"></i>
+				</a>
+			</div>
+			<div class="dropdown">
+				<ul id="navDropdown" class="nav-links">
+					<li><a href="../index.html">Home</a></li>
+					<div class="break"></div>
+					<li><a class="active" href="../projects.html">Projects</a></li>
+					<div class="break"></div>
+					<li><a href="../about.html">About</a></li>
+				</ul>
+			</div>
+		</div>
+		<script>
+			function toggleDropNav() {
+			  var x = document.getElementById("navDropdown");
+			  if (x.className === "nav-links") {
+			    x.className += " drop";
+			  } else {
+			    x.className = "nav-links";
+			  }
+			}
+		</script>
+	</header>
+	<main>
+		<div class="content-wrapper">
+			<section class="project-header">
+				<a href="../projects.html">Projects / 4x4x4 LED cube v1</a>
+				<h4 class="subheader">SOFTWARE · ELECTRONICS · ARDUINO</h4>
+				<h1>4x4x4 LED cube v1</h1>
+				<p class="section-desc">4x4x4 LED cube created for my grade 11 computer engineering summative project.</p>
+				<img src="../assets/lcv1_thumb.png" alt="4x4x4 LED cube">
+			</section>
+			<section class="project-overview">
+				<div class="project-details">
+					<hr/>
+					<p class="tags">DATE</p>
+					<p>2019</p>
+					<p class="tags">FIELD</p>
+					<p>Electronics</p>
+					<p class="tags">CONCEPTS</p>
+					<p>Multiplexing</p>
+					<p class="tags">TOOLS & TECHNOLOGIES</p>
+					<p>Arduino</p>
+					<p class="tags">DOCUMENTATION</p>
+					<a href="https://github.com/CasualCanadian/led-cube" target="_blank">GitHub Repo</a>
+				</div>
+				<div class="project-sections">
+					<h3>Project overview</h3>
+					<p>Lorem ipsum adsnuhd basd bajsbd jawj dbajhsdv ja dwjh vasj hdvawdv asvd jgawdhg vasjgd vjawg dhawv dhgavd sjgvdjaw dja vduas vdagwvd  ugawvd uavsd as...</p>
+					<p><br>Lorem ipsum...</p>
+					<ul>
+						<li>Test</li>
+						<li>Test</li>
+						<li>Test</li>
+					</ul>
+					<p>Lorem ipsum...</p>
+					<h3>Engineering challenge</h3>
+					<p>Lorem ipsum...</p>
+					<img src="../assets/fc_thumb.jpg" alt="">
+					<h3>Design & development</h3>
+					<p>Lorem ipsum...</p>
+					<h3>Results</h3>
+					<p>Lorem ipsum...</p>
+				</div>
+			</section>
+			<hr class="section-break"/>
+			<section class="similar-projects">
+				<h2>More similar projects</h2>
+				<a class="button projects-page" href="../projects.html">All projects</a>
+				<div class="card-wrapper-small">
+					<a class="card" href="led-cube-v2.html">
+						<div class="thumbnail lc-v2-thumb"></div>
+						<div class="card-content">
+							<p class="tags">SOFTWARE · ELECTRONICS · ARDUINO</p>
+							<h3 class="project-title">4x4x4 LED cube v2</h3>
+							<p class="card-desc">Improved design of my initial 2019 LED cube. Includes a 3D printed/acrylic enclosure.</p>
+						</div>
+					</a>
+					<a class="card" href="flow-cytometer.html">
+						<div class="thumbnail fc-thumb"></div>
+						<div class="card-content">
+							<p class="tags">AEROSPACE · ELECTRONICS · SIGNAL PROCESSING</p>
+							<h3 class="project-title">Europan flow cytometer</h3>
+							<p class="card-desc">A custom flow cytometer developed for AERO4842, <i>Spacecraft Design II</i>. Designed to detect micro-organisms in Europa's sub-surface ocean.</p>
+						</div>
+					</a>
+					<a class="card" href="projects/jareds.html">
+						<div class="thumbnail jareds-thumb"></div>
+						<div class="card-content">
+							<p class="tags">ELECTRONICS · FIRMWARE · COMPUTER VISION</p>
+							<h3 class="project-title">J.A.R.E.D.S</h3>
+							<p class="card-desc">Grade 12 computer engineering summative project. A modified Nerf gun leveraging computer vision to automatically track and shoot targets.</p>
+						</div>
+					</a>
+				</div>
+			</section>
+		</div>
+	</main>
+	<footer>
+		<div class="content-wrapper">
+			<p>Copyright &copy;<script>document.write(new Date().getFullYear())</script> Gabriel Carey</p>
+		</div>
+	</footer>
+</body>
