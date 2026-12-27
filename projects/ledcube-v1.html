@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<meta name="description" content="4x4x4 LED Cube">
+		<meta name="author" content="Gabriel Carey">
+		<meta name="keywords" content="Engineering, LED Cube, Projects, Gabriel Carey, 4x4x4, Arduino">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+		<title>4x4x4 LED Cube (v1)</title>
+
+		<link rel="stylesheet" href="../styles/projectstyles.css">
+		<link rel="stylesheet" href="../styles/stylesheet.css">
+		<link rel="stylesheet" href="../styles/header.css">
+		<link rel="stylesheet" href="../styles/footer.css">
+		<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+		<link rel="icon" href="../icons/favicon.png">
+	</head>
+	<body>
+		<header>
+			<div class="banner">
+				<img src="../icons/favicon.png" alt="GC Icon">
+			</div>
+			<div class="navbar">
+				<ul class="navlist">
+					<li class="navlist_em"><a href="../index.html">Home</a></li>
+					<li class="navlist_em active"><a href="../projects.html">Projects</a></li>
+					<li class="navlist_em"><a href="../about.html">About Me</a></li>
+				</ul>
+			</div>
+			<hr/>
+		</header>
+		<main>
+			<div class="project-heading">
+				<h1>4x4x4 LED Cube (v1)</h1>
+				<hr>
+			</div>
+			<div class="project-description">
+				<center><img src="../photos/projects/ledcube/v1.png"></center>
+				<p>This was my very first project involving anything other than a keyboard and a computer screen. It was for the summative for my grade eleven computer engineering course. It was also my first time properly soldering for an actual project, hence why some of the connections are not that great, although in my defence soldering the copper wires together, especially vertically stacking the layers was no easy task-especially for a first time solderer. The amount of soldering I had to do in such a short amount of time for a newbie burned me out. No literally, I got first degree burns and a permanent scar on my forearm from the time that I slammed my table and burned my skin with a 400 degree celsius soldering iron.</p>
+				<p>Below is an image of the circuit I created to drive the LED cube. It's basically just a bunch of NPN BJTs, with gate resistors and an IR receiver to receive signals transmitted from a remote to control the animations. I used a breadboard because I had already spent enough time soldering for this project, and I had never soldered on a PCB/protoboard before so I kept things simple.</p>
+				<center><img src="../photos/projects/ledcube/driver_v1.jpg"></center>
+				<p>Here are some short videos of several of the animations (I believe that there were at least 10 in total). The first one goes up and down, the second one outlines small cubes, and the last one is a sine wave.</p>
+				<center><video src="../videos/up_down.mov" controls>LED Cube animation 1</video></center>
+				<center><video src="../videos/squares_fast.mov" controls>LED Cube animation 2</video></center>
+				<center><video src="../videos/wave.mov" controls>LED Cube animation 3</video></center>
+			</div>
+		</main>
+		<footer>
+			<div class="footer-content">
+				<h3>Contact</h3>
+				<p>Email: gabe.timothy@gmail.com</p>
+				<ul class="socials">
+					<li><a href="https://www.youtube.com/channel/UCow53GnAa1fRBCm-3Q6ZQ3Q" target="_blank"><i class="fa fa-youtube-play"></i></a></li>
+					<li><a href="https://www.linkedin.com/in/gabriel-carey-121920252/" target="_blank"><i class="fa fa-linkedin-square"></i></a></li>
+					<li><a href="https://github.com/CasualCanadian" target="_blank"><i class="fa fa-github"></i></a></li>
+				</ul>
+			</div>
+			<div class="footer-end">
+				<p>copyright &copy;<script>document.write(new Date().getFullYear())</script> Gabriel Carey</p>
+			</div>
+		</footer>
+	</body>
+</html>
