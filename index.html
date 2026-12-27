@@ -1,0 +1,153 @@
+<!DOCTYPE HTML>
+<head>
+	<meta charset="UTF-8">
+	<meta name="description" content="Homepage for Gabriel Carey's project archive">
+	<meta name="author" content="Gabriel Carey">
+	<meta name="keywords" content="Engineering, Projects, Gabriel Carey, Aerospace, Electronics">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<link rel="stylesheet" href="styles/stylesheet.css">
+	<link rel="stylesheet" href="styles/header-styles.css">
+	<link rel="stylesheet" href="styles/footer-styles.css">
+	<link rel="stylesheet" href="styles/card-styles.css">
+	<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+
+	<title>Homepage | Gabriel Carey</title>
+</head>
+<body>
+	<header>
+		<div class="content-wrapper">
+			<a class="logo" href="index.html">Gabriel Carey<small>ENGINEERING PORTFOLIO</small></a>
+			<div class="navbar">
+				<nav>
+					<ul class="nav-links">
+						<li><a class="active" href="index.html">Home</a></li>
+						<li><a href="projects.html">Projects</a></li>
+						<li><a href="about.html">About</a></li>
+					</ul>
+				</nav>
+				<a href="javascript:void(0);" class="icon" onclick="toggleDropNav()">
+					<i class="fa fa-bars"></i>
+				</a>
+			</div>
+			<div class="dropdown">
+				<ul id="navDropdown" class="nav-links">
+					<li><a class="active" href="">Home</a></li>
+					<div class="break"></div>
+					<li><a href="projects.html">Projects</a></li>
+					<div class="break"></div>
+					<li><a href="about.html">About</a></li>
+				</ul>
+			</div>
+		</div>
+		<script>
+			function toggleDropNav() {
+			  var x = document.getElementById("navDropdown");
+			  if (x.className === "nav-links") {
+			    x.className += " drop";
+			  } else {
+			    x.className = "nav-links";
+			  }
+			}
+		</script>
+	</header>
+	<main>
+		<div class="content-wrapper">
+			<section class="hero"><!-- Website Hero -->
+				<div class="text">
+					<p class="hero-subtitle">ENGINEERING · DESIGN · DEVELOPMENT</p>
+					<h1 class="hero-heading">Translating theory to hardware</h1>
+					<p class="hero-text">A portfolio of all of my past and current projects as an aerospace engineering student, starting from high-school through post-secondary.</p>
+					<a class="button" href="projects.html">Explore My Projects</a>
+				</div>
+				<div class="hero-image">
+					<img src="assets/hero_pic.jpg">
+					<p class="tags">4x4x4 LED Cube (Improved Version)</p>
+				</div>
+			</section>
+			<section><!-- Project Highlights -->
+				<h4>PORTFOLIO</h4>
+				<h2>Highlighted projects</h2>
+				<a class="button projects-page" href="projects.html">All projects</a>
+				<p>A brief look at some of the more recent projects that have been in the works.</p>
+				<div class="card-wrapper-small">
+					<a class="card" href="projects/flow-cytometer.html">
+						<div class="thumbnail fc-thumb"></div>
+						<div class="card-content">
+							<p class="tags">AEROSPACE · ELECTRONICS · SIGNAL PROCESSING</p>
+							<h3 class="project-title">Europan flow cytometer</h3>
+							<p class="card-desc">A custom flow cytometer developed for AERO4842, <i>Spacecraft Design II</i>. Designed to detect micro-organisms in Europa's sub-surface ocean.</p>
+						</div>
+					</a>
+					<a class="card" href="projects/visualpfas.html">
+						<div class="thumbnail vp-thumb"></div>
+						<div class="card-content">
+							<p class="tags">SOFTWARE · .NET DEVELOPMENT · MVVM · C#</p>
+							<h3 class="project-title">VisualPFAS</h3>
+							<p class="card-desc">Developed for EnSafe Inc., VisualPFAS enhances the visualization of PFAS and other chemicals at contaminated sites, converting raw data into simple visuals.</p>
+						</div>
+					</a>
+					<a class="card" href="projects/cpp-game-engine.html">
+						<div class="thumbnail cppzombie-thumb"></div>
+						<div class="card-content">
+							<p class="tags">SOFTWARE · GAME DEVELOPMENT · C++</p>
+							<h3 class="project-title">Custom C++ game engine</h3>
+							<p class="card-desc">A custom 2D game engine written in C++, using SFML. Implements collision checking, AI pathfinding, lighting.</p>
+						</div>
+					</a>
+					<a class="card" href="projects/cusat-cdh.html">
+						<div class="thumbnail cusat-thumb"></div>
+						<div class="card-content">
+							<p class="tags">AEROSPACE · ELECTRONICS · FIRMWARE</p>
+							<h3 class="project-title">CuSAT capstone</h3>
+							<p class="card-desc">Work as part of the C&DH sub-team for Carleton University's ongoing CuSAT capstone.</p>
+						</div>
+					</a>
+					<a class="card" href="projects/elearning-platform.html">
+						<div class="thumbnail elearn-thumb"></div>
+						<div class="card-content">
+							<p class="tags">SOFTWARE · WEB DESIGN · FULL-STACK DEVELOPMENT</p>
+							<h3 class="project-title">SERDP/ESTCP e-learning platform</h3>
+							<p class="card-desc">An E-Learning quiz platform developed for SERDP/ESTCP. Users can register and take quizzes to receive certificates of completion.</p>
+						</div>
+					</a>
+					<a class="card" href="projects/aiaa-sadie.html">
+						<div class="thumbnail aiaa-thumb"></div>
+						<div class="card-content">
+							<p class="tags">AEROSPACE · CAD</p>
+							<h3 class="project-title">2024 AIAA design challenge</h3>
+							<p class="card-desc">Conceptual design for the 2024 AIAA challenge, an aircraft that can disperse sulfuric acid into the atmosphere to combat climate change.</p>
+						</div>
+					</a>
+				</div>
+			</section>
+			<section><!-- Additional Info -->
+				<hr/>
+				<div class="mini-about">
+					<div class="left">
+						<h4>A LITTLE ABOUT ME</h4>
+						<h2>Applying lessons from the classroom into real engineering.</h2>
+					</div>
+					<div class="right">
+						<p class="about-summary">I'm an engineering student that enjoys combining interdisciplinary engineering concepts into real-world projects, designing systems that combine hardware and software to cement my learning from the classroom.</p>
+						<a class="about-me-link" href="about.html">More about me</a>
+						<div class="contact">
+							<h3>Contact</h3>
+							<p class="email">gabe.timothy@gmail.com</p>
+							<ul class="socials">
+								<li><a class="socials-yt" href="https://www.youtube.com/channel/UCow53GnAa1fRBCm-3Q6ZQ3Q" target="_blank"><i class="fa fa-youtube-play"></i></a></li>
+								<li><a class="socials-in" href="https://www.linkedin.com/in/gabriel-carey-121920252/" target="_blank"><i class="fa fa-linkedin-square"></i></a></li>
+								<li><a class="socials-gh" href="https://github.com/CasualCanadian" target="_blank"><i class="fa fa-github"></i></a></li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</section>
+		</div>
+	</main>
+	<footer>
+		<div class="content-wrapper">
+			<p>Copyright &copy;<script>document.write(new Date().getFullYear())</script> Gabriel Carey</p>
+		</div>
+	</footer>
+</body>

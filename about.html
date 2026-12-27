@@ -1,0 +1,89 @@
+<!DOCTYPE HTML>
+<head>
+	<meta charset="UTF-8">
+	<meta name="description" content="About Gabriel Carey">
+	<meta name="author" content="Gabriel Carey">
+	<meta name="keywords" content="Engineering, Projects, Gabriel Carey, Aerospace, Electronics">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<link rel="stylesheet" href="styles/stylesheet.css">
+	<link rel="stylesheet" href="styles/header-styles.css">
+	<link rel="stylesheet" href="styles/footer-styles.css">
+	<link rel="stylesheet" href="styles/card-styles.css">
+	<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+
+	<title>About | Gabriel Carey</title>
+</head>
+<body>
+	<header>
+		<div class="content-wrapper">
+			<a class="logo" href="index.html">Gabriel Carey<small>ENGINEERING PORTFOLIO</small></a>
+			<div class="navbar">
+				<nav>
+					<ul class="nav-links">
+						<li><a href="index.html">Home</a></li>
+						<li><a href="projects.html">Projects</a></li>
+						<li><a class="active" href="about.html">About</a></li>
+					</ul>
+				</nav>
+				<a href="javascript:void(0);" class="icon" onclick="toggleDropNav()">
+					<i class="fa fa-bars"></i>
+				</a>
+			</div>
+			<div class="dropdown">
+				<ul id="navDropdown" class="nav-links">
+					<li><a href="index.html">Home</a></li>
+					<div class="break"></div>
+					<li><a href="projects.html">Projects</a></li>
+					<div class="break"></div>
+					<li><a class="active" href="about.html">About</a></li>
+				</ul>
+			</div>
+		</div>
+		<script>
+			function toggleDropNav() {
+			  var x = document.getElementById("navDropdown");
+			  if (x.className === "nav-links") {
+			    x.className += " drop";
+			  } else {
+			    x.className = "nav-links";
+			  }
+			}
+		</script>
+	</header>
+	<main>
+		<div class="content-wrapper">
+			<section class="about-intro">
+				<img src="assets/extra/pfp.jpg" alt="Picture of Gabriel Carey">
+				<div class="about-content">
+					<h4 class="subheader">ABOUT ME</h4>
+					<h1>Hey, I'm Gabe</h1>
+					<p>I'm a student at Carleton University studying Aerospace engineering. I'm interested in all things engineering, particularly aerospace and mechatronics. I started my university degree in computer systems engineering, then eventually made the decision to switch to aerospace after my first year.<br></p>
+					<p>I built this website to serve as a repository for all of my past and current projects — a place for me to show off my work and keep track of all the documentation that I have available.<br></p>
+					<p>If you have any questions about any of my work, you can reach me at <b>gabe.timothy@gmail.com</b>. If you would like to take a look at some of the code, I have several public repositories on <a href="https://github.com/CasualCanadian" target="_blank">GitHub</a>. I've also uploaded some videos to my <a href="https://www.youtube.com/@garagerobotics8303" target="_blank">YouTube channel</a> covering a few projects, so feel free to take a look!</p>
+				</div>
+			</section>
+			<section>
+				<hr/>
+				<h2>Beyond engineering</h2>
+				<p>Finding balance in life between work and hobbies is important, especially when you have so many of them. Some of my hobbies include swimming, weightlifting, calisthenics, motorcycles, video games, cooking, baking, guitar/bass, Rubik's cubes... and you get the point. Additionally, I'm also on the university swim team and the bassist for a local Ottawa band - The Major Turns - check us out! Here's a brief look at what my other life looks like:</p>
+				<div class="hobby-grid">
+					<img class="hobby-img" src="assets/extra/dog.jpg" style="grid-area: img-1">
+					<img class="hobby-img" src="assets/extra/computer.jpg" style="grid-area: img-2">
+					<img class="hobby-img" src="assets/extra/calisthenics.png" style="grid-area: img-3">
+					<img class="hobby-img" src="assets/extra/bass.jpg" style="grid-area: img-4">
+					<img class="hobby-img" src="assets/extra/moto.jpg" style="grid-area: img-5">
+					<img class="hobby-img" src="assets/extra/bench.png" style="grid-area: img-6">
+					<img class="hobby-img" src="assets/extra/swim.jpg" style="grid-area: img-7">
+					<img class="hobby-img" src="assets/extra/apple_pie.jpg" style="grid-area: img-8">
+					<img class="hobby-img" src="assets/extra/coc.png" style="grid-area: img-9">
+				</div>
+			</section>
+		</div>
+	</main>
+	<footer>
+		<div class="content-wrapper">
+			<p>Copyright &copy;<script>document.write(new Date().getFullYear())</script> Gabriel Carey</p>
+		</div>
+	</footer>
+</body>

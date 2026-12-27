@@ -1,0 +1,63 @@
+Home
+
+Projects
+
+ - Categories
+	- Aerospace
+	- Electronics
+	- Software
+
+ - Java Zombies
+	- Software, Java
+	- 2020
+ - Squares
+	- Software, Java
+	- 2020
+ - LED Cube
+	- Electronics, Arduino
+	- Winter 2019
+	- 2019
+ - LED Cube v2
+	- Electronics, Arduino
+	- 2025
+ - VisualCS
+	- Software, C#
+	- 2020
+ - SEQUENCE
+	- Software, C#
+	- 2020
+ - J.A.R.E.D.S
+	- Electronics, Arduino
+	- 2021
+
+ - Jump Counter
+	- Software, Python
+	- 2021
+ - Ping Pong Ball Delivery
+	- Electronics
+	- 2022
+ - SADIE-65
+	- Aerospace, CAD
+	- 2024
+ - VisualPFAS
+	- Software, C#, .NET
+	- 2023-current
+ - SERDP/ESTCP Quiz Platform
+	- Software, PHP, MySQL, Javascript, HTML, CSS
+	- 2025-2026
+ - C++ Zombies
+	- Software, C++
+	- 2026-current
+ - CuSAT Capstone
+	- Aerospace, Electronics
+	- 2026-2027
+ - Europan Flow Cytometer
+	- Aerospace, Electronics
+	- 2026
+
+About
+ - Extra
+	- Motorcycle
+	- Band
+	- Swimming
+	- Calisthenics
