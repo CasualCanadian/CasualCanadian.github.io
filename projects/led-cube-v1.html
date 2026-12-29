@@ -65,37 +65,52 @@
 					<hr/>
 					<p class="tags">DATE</p>
 					<p>2019</p>
+					<p class="tags">COURSE</p>
+					<p>Grade 11 computer engineering</p>
 					<p class="tags">FIELD</p>
 					<p>Electronics</p>
 					<p class="tags">CONCEPTS</p>
-					<p>Multiplexing</p>
+					<p>LED cube multiplexing</p>
 					<p class="tags">TOOLS & TECHNOLOGIES</p>
-					<p>Arduino</p>
+					<p>Arduino, IR receiver/transmitter</p>
 					<p class="tags">DOCUMENTATION</p>
 					<a href="https://github.com/CasualCanadian/led-cube" target="_blank">GitHub Repo</a>
 				</div>
 				<div class="project-sections">
 					<h3>Project overview</h3>
-					<p>Lorem ipsum adsnuhd basd bajsbd jawj dbajhsdv ja dwjh vasj hdvawdv asvd jgawdhg vasjgd vjawg dhawv dhgavd sjgvdjaw dja vduas vdagwvd  ugawvd uavsd as...</p>
-					<p><br>Lorem ipsum...</p>
-					<ul>
-						<li>Test</li>
-						<li>Test</li>
-						<li>Test</li>
-					</ul>
-					<p>Lorem ipsum...</p>
-					<h3>Engineering challenge</h3>
-					<p>Lorem ipsum...</p>
-					<img src="../assets/fc_thumb.jpg" alt="">
+					<p>A blue 4x4x4 LED cube, driven by a 16-pin multiplexed input programmed by an Arduino Uno. Animations can be cycled through via IR receiver and a remote.</p>
+
+					<h3>Project objective</h3>
+					<p>This LED cube was designed for my grade 11 computer engineering course summative back in 2019. This course introduced us to basic digital electronics, as we did a fair bit of tinkering with an Arduino kit. We were able to choose our own projects for the end-of-term summative, so I decided to build an LED cube, using what I had learned about LEDs, bipolar junction transistors (BJTs), and Arduinos.</p>
+
 					<h3>Design & development</h3>
-					<p>Lorem ipsum...</p>
+					<p>The LED cube consists of four layers of an array of 16x16 blue LEDs stacked on top of one another. The horizontal/vertical LED lines are connected with thin gauge, straightened copper wire.</p>
+					<br>
+					<img src="../assets/led-cube/single_layer.jpeg" alt="Single layer of LED cube">
+					<br>
+					<p>These layers are then stacked and connected to one another, in such a way that any single LED can be enabled at a time by setting the respective VCC/GND general purpose input-output (GPIO) pins to high. By connecting the LEDs in this way, only 8 VCC pins and 8 GND pins are required to power the entire cube and create any light patterns.</p>
+					<br>
+					<p>By looping through each of the 8 ground pins sequentially, only a maximum of one LED can ever be enabled for one VCC input. In order to enable more specific LEDs at a time, these ground lines are enabled/disabled sequentially very quickly, so fast that the human eye can't render when they turn on/off. This effect is used to make it appear that multiple LEDs across the cube are on at the same time, when in reality they are just being turned on and off very quickly, faster than our eyes can notice.</p>
+					<br>
+					<img src="../assets/led-cube/driving_circuit.jpg" alt="Single layer of LED cube">
+					<br>
+					<p>The LED cube is driven by the circuit showed in the above picture. The cube VCC inputs are connected directly to the Arduino's GPIO pins with current-limiting resistors to protect the LEDs from the excessive 5v Arduino GPIO output. The cube GND inputs are grounded using BJTs that act as switches. The bases of each BJT are connected to the Arduino's GPIO pins. The IR receiver module is connected directly to an Ardunio. A green LED was also added as a indicator LED to indicate when the cube is powered on.</p>
+
 					<h3>Results</h3>
-					<p>Lorem ipsum...</p>
+					<p>The following video shows some of the different animations that I programmed for the cube:</p>
+					<br>
+					<iframe class="yt-embed" src="https://www.youtube.com/embed/OiPtkC3d_F8?si=CZLggGjD0I7RZQTD" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+					<br>
+					<p>If I recall correctly (this was many years ago...) this project got me over an A! The cube worked well initially, however the mediocre solder joints didn't hold up well in transportation, leading to the cube falling apart slightly, particularly the wires that were soldered to the female header pins underneath the perfboard. As of now, the cube no longer functions <a href="led-cube-v2.html">(however I did improve upon the design here)</a>.</p>
+					<br>
+					<p>I believe this was my first project involving any form of soldering, so this was a new concept to me at the time (and it certainly shows)! This is definitely what held the project back, as more secure solder joints in the cube would improve its conductivity and reliability. It turns out trying to solder LED leads to copper wires with insufficient flux is exceedingly difficult!</p>
+					<br>
+					<p>This project served as a great introduction to digital electronics, teaching me how to build an LED cube, use BJTs, and program an Arduino. The project also allowed me to work on my soldering skills and patience.</p>
 				</div>
 			</section>
 			<hr class="section-break"/>
 			<section class="similar-projects">
-				<h2>More similar projects</h2>
+				<h2>Similar projects</h2>
 				<a class="button projects-page" href="../projects.html">All projects</a>
 				<div class="card-wrapper-small">
 					<a class="card" href="led-cube-v2.html">

@@ -543,9 +543,28 @@ div.project-details a
 	margin-bottom: 0.5em;
 }
 
+.project-sections p
+{
+	text-align: justify;
+}
+
+.project-sections a:hover
+{
+	transition: all 0.3s ease 0s;
+}
+
+.project-sections a:hover
+{
+	color: var(--accent-color);
+}
+
 .project-sections img
 {
 	width: 100%;
+	border-radius: 3px;
+	-moz-border-radius: 3px;
+	-webkit-border-radius: 3px;
+	display: block;
 }
 
 hr.section-break
@@ -565,6 +584,9 @@ section.similar-projects
 	height: auto;
 	aspect-ratio: 16 / 9;
 	display: block;
+	border-radius: 3px;
+	-moz-border-radius: 3px;
+	-webkit-border-radius: 3px;
 }
 
 @media screen and (max-width: 800px)
