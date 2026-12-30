@@ -57,8 +57,8 @@
 				<a href="../projects.html">Projects / Squares</a>
 				<h4 class="subheader">SOFTWARE · NETWORKING · MULTITHREADING · JAVA</h4>
 				<h1>Squares</h1>
-				<p class="section-desc">A custom flow cytometer developed for AERO4842, <i>Spacecraft Design II</i>. Designed to detect micro-organisms in Europa's sub-surface ocean.</p>
-				<img src="../assets/squares_thumb.png" alt="Custom flow cytometer apparatus">
+				<p class="section-desc">Grade 11 computer science summative project. A multiplayer game implementing java sockets, multithreading, and what I learned from previous projects.</p>
+				<img src="../assets/squares_thumb.png" alt="Screenshot of Squares main menu">
 			</section>
 			<section class="project-overview">
 				<div class="project-details">
@@ -70,7 +70,7 @@
 					<p class="tags">FIELD</p>
 					<p>Software</p>
 					<p class="tags">CONCEPTS</p>
-					<p>Game design, networking, multithreading</p>
+					<p>Game design, OOP, networking, multithreading</p>
 					<p class="tags">TOOLS & TECHNOLOGIES</p>
 					<p>Java, Eclipse IDE, Java sockets</p>
 					<p class="tags">DOCUMENTATION</p>
@@ -78,21 +78,44 @@
 				</div>
 				<div class="project-sections">
 					<h3>Project overview</h3>
-					<p>Lorem ipsum adsnuhd basd bajsbd jawj dbajhsdv ja dwjh vasj hdvawdv asvd jgawdhg vasjgd vjawg dhawv dhgavd sjgvdjaw dja vduas vdagwvd  ugawvd uavsd as...</p>
-					<p><br>Lorem ipsum...</p>
-					<ul>
-						<li>Test</li>
-						<li>Test</li>
-						<li>Test</li>
-					</ul>
-					<p>Lorem ipsum...</p>
-					<h3>Engineering challenge</h3>
-					<p>Lorem ipsum...</p>
-					<img src="../assets/fc_thumb.jpg" alt="">
+					<p>A simple 2D, large-scale multiplayer game of cat and mouse where the player must simultaneously avoid certain players while chasing others. The objective of the game as the player is to survive for as long as possible and make it as high as they can on the leaderboard.</p>
+
+					<h3>Project objective</h3>
+					<p>This project was created for my grade 11 computer science summative project. It includes many of the systems I designed from my <a href="java-zombies.html">previous game</a>, while implementing java sockets for multiplayer capabilities.</p>
+
 					<h3>Design & development</h3>
-					<p>Lorem ipsum...</p>
+					<p>Fundamentally, this game is quite similar to my Java zombies game. Two functions, tick() and render(), are called inside of the main game loop. The tick function updates the game's state and simulates the physics while the render function draws everything to the window. A handler object stores all of the game objects, and loops through them sequentially, calling their tick and render functions to keep their states up-to-date and render them to the screen. One major addition to this game is the ability to maximize the screen to full-screen.</p>
+					<br>
+					<p>The main addition to the game is obviously the multiplayer feature. This was implemented using Java sockets, and separating the game into server and client applications. The server handles all of the ticking, keeping all of the game objects up-to-date. The client side application handles player input and renders objects to the screen.</p>
+					<br>
+					<p>The menu has 5 different buttons: Play, Options, Help, Credits, and Quit.</p>
+					<br>
+					<img src="../assets/squares/menu_light.png" alt="Squares menu with light theme">
+					<br>
+					<p>Under the options page, there are two different tabs. The first tab contains game settings: selecting the theme, and showing/hiding the in-game frames-per-second (FPS) counter.</p>
+					<br>
+					<img src="../assets/squares/settings.png" alt="Squares settings menu">
+					<br>
+					<p>The second tab contains the modifiable keybinds.</p>
+					<br>
+					<img src="../assets/squares/keybinds.png" alt="Squares keybind settings">
+					<br>
+					<p>The help page provides annotations for the UI, showing off the minimap, leaderboard, and controls. It also explains the color hierarchy.</p>
+					<br>
+					<img src="../assets/squares/help.png" alt="Squares UI description">
+					<br>
+					<p>Each server starts with a total of 50 bots to populate the server. As players join, bots are removed such that the total square count (players + bots) is equal to 50, stimulating gameplay and keeping the game alive when player counts are low.</p>
+
 					<h3>Results</h3>
-					<p>Lorem ipsum...</p>
+					<p>The following video shows off some gameplay and walks through the entire project, both the server and client applications.</p>
+					<br>
+					<iframe class="yt-embed" src="https://www.youtube.com/embed/ENB7BuS_md4?si=wS6LWUUcdwZX0c5J" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+					<br>
+					<p>So I actually managed to complete this project. If interested, the source code and the .jar for the client-side application can be found <a href="https://github.com/CasualCanadian/squares" target="_blank">here</a>. Unfortunately, my old pre-built PC where everything was saved totally died, and I lost some of the files. Fortunately I was able to save all of the server source code and the compiled .class files for the client application. These .class files are included in the repository, and can be decompiled into the original Java source code.</p>
+					<br>
+					<p>In order to connect to a server across WAN, you will need to forward the necessary ports and may need to open those ports over your firewall. If just connecting locally, local IPs will suffice and no port forwarding is required.</p>
+					<br>
+					<p>I had a lot of fun coding this project, and it helped me learn a lot about networking and implementing it into game design. It also gave me more experience with OOP programming in Java, multi-threading, and elements of game design.</p>
 				</div>
 			</section>
 			<hr class="section-break"/>

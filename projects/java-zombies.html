@@ -68,27 +68,54 @@
 					<p class="tags">FIELD</p>
 					<p>Software</p>
 					<p class="tags">CONCEPTS</p>
-					<p>Game design</p>
+					<p>Game design, OOP</p>
 					<p class="tags">TOOLS & TECHNOLOGIES</p>
 					<p>Java, Eclipse IDE, Adobe Photoshop</p>
 				</div>
 				<div class="project-sections">
 					<h3>Project overview</h3>
-					<p>Lorem ipsum adsnuhd basd bajsbd jawj dbajhsdv ja dwjh vasj hdvawdv asvd jgawdhg vasjgd vjawg dhawv dhgavd sjgvdjaw dja vduas vdagwvd  ugawvd uavsd as...</p>
-					<p><br>Lorem ipsum...</p>
-					<ul>
-						<li>Test</li>
-						<li>Test</li>
-						<li>Test</li>
-					</ul>
-					<p>Lorem ipsum...</p>
-					<h3>Engineering challenge</h3>
-					<p>Lorem ipsum...</p>
-					<img src="../assets/fc_thumb.jpg" alt="">
+					<p>A 2D, top-down zombie shooter game written in Java. Wave based, the player must survive waves of zombies, levelling up and getting points to unlock stronger weapons and gear.</p>
+
+					<h3>Project objective</h3>
+					<p>I started this project at the start of 2020 to help myself learn Java. At this point in time I was watching YouTube tutorials, learning how to make games and familiarize myself with the concept of object-oriented programming (OOP).</p>
+
 					<h3>Design & development</h3>
-					<p>Lorem ipsum...</p>
+					<p>The game is purely written in Java. Within the main game loop, there are two functions that are called: tick() and render(). The tick function updates the state of all objects in the game, simulating the game physics. The render function draws all the objects in view of the camera to the window. The window itself was built using a Java applet, which is pretty outdated, making it difficult to add some features to the window. For example, the window cannot be resized as I was unable to figure out how to do this.</p>
+					<br>
+					<p>A handler object exists, who's sole purpose is to keep track of all of the other objects in the game (zombies, bullets, structures, etc). This handler then loops through every object, and calls their tick() and render() methods as appropriate. The handler function is also responsible for handling collisions.</p>
+					<br>
+					<p>To create all of the assets and sprites I used Adobe Photoshop to make the pixel art. Now I'm not much of an artist and this was my first experience making any kind of pixel art, but I'm quite happy with how some of the assets turned out. Here are the 2D assets I created for the game:</p>
+					<br>
+					<img src="../assets/java-zombies/assets.png" alt="Game assets">
+					<br>
+					<p>And here are the guns:</p>
+					<br>
+					<img src="../assets/java-zombies/weapon_assets.png" alt="Weapon assets">
+					<br>
+					<p>These assets are then loaded into the program, and rendered as a layer for each of the objects in-game. Here is a screenshot of what the game looks like:</p>
+					<br>
+					<img src="../assets/java-zombies/gameplay.png" alt="Screenshot of gameplay">
+					<br>
+					<p>Of course, the player needs a way to obtain better weapons and upgrade what they already have. They do this in the shop, where they can buy new guns, upgrade their current guns, and buy more ammo.</p>
+					<br>
+					<img src="../assets/java-zombies/shop.png" alt="Screenshot of shop">
+					<br>
+					<p>Players also earn XP from kills and surviving waves, each level grants them a skill point that can be invested in different skills to enhance their character's stats.</p>
+					<br>
+					<img src="../assets/java-zombies/skills_menu.png" alt="Screenshot of skills menu">
+					<br>
+					<p>In regards to the zombies and their aggro, there isn't really any true AI pathfinding implementation here. There is also no player detection, as once they spawn in they already know the location of the player. The zombies simply travel in a straight line, making it easy for them to get stuck on walls and other obstacles while chasing the player. This can be observed in the gameplay footage.</p>
+
 					<h3>Results</h3>
-					<p>Lorem ipsum...</p>
+					<p>The following video shows a voice-over of the gameplay, walking through how the game works and the different things players can do to upgrade their character.</p>
+					<br>
+					<iframe class="yt-embed" src="https://www.youtube.com/embed/l-PfCTDcd1w?si=NXBpcL8xt9W4paSG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+					<br>
+					<p>Considering this was my first long-term software project, and my first experience with game development and OOP, I would consider the project a success. It can be a fun game to hop on to pass the time on occasion. Unfortunately, I never ended up finishing the game, although I didn't undertake the project with an end in sight, it was always intended to be more of a passion project to help me learn Java. That being said, I did end up taking a lot of what I learned from this project and applying it to my next project, my grade 11 computer science summative: <a href="squares.html">Squares</a>.</p>
+					<br>
+					<p>One thing that I wasn't able to figure out however, was how to add audio to the game. Adding audio and sound effects would greatly enhance the gameplay and immersion, this is one of the things I was never able to figure out with my Java games. That being said, this game was still a great learning opportunity. I got experience with OOP programming, multi-threading, creating and adding sprites to my games, as well as some basic principles of game design and creating pixel art with Adobe Photoshop.</p>
+					<br>
+					<p>Recently I decided to learn C++, and figured that a great project to start with to help me learn the language was to port over this game to C++ and build it from there. That project already implements many features this game lacks, such as fullscreen, audio, proper AI pathfinding, lighting, and more. You can find the project <a href="cpp-game-engine.html">here</a>.</p>
 				</div>
 			</section>
 			<hr class="section-break"/>

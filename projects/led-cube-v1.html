@@ -92,7 +92,7 @@
 					<br>
 					<p>By looping through each of the 8 ground pins sequentially, only a maximum of one LED can ever be enabled for one VCC input. In order to enable more specific LEDs at a time, these ground lines are enabled/disabled sequentially very quickly, so fast that the human eye can't render when they turn on/off. This effect is used to make it appear that multiple LEDs across the cube are on at the same time, when in reality they are just being turned on and off very quickly, faster than our eyes can notice.</p>
 					<br>
-					<img src="../assets/led-cube/driving_circuit.jpg" alt="Single layer of LED cube">
+					<img src="../assets/led-cube/driving_circuit.jpg" alt="LED cube driving circuit">
 					<br>
 					<p>The LED cube is driven by the circuit showed in the above picture. The cube VCC inputs are connected directly to the Arduino's GPIO pins with current-limiting resistors to protect the LEDs from the excessive 5v Arduino GPIO output. The cube GND inputs are grounded using BJTs that act as switches. The bases of each BJT are connected to the Arduino's GPIO pins. The IR receiver module is connected directly to an Ardunio. A green LED was also added as a indicator LED to indicate when the cube is powered on.</p>
 
