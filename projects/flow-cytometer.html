@@ -72,7 +72,7 @@
 					<p class="tags">CONCEPTS</p>
 					<p>Optics, fluidics, electronics, signal processing</p>
 					<p class="tags">TOOLS & TECHNOLOGIES</p>
-					<p>Arduino, python, MATLAB, trans-impedance amplifiers, laser diodes, aspheric lenses, capillaries, hydrodynamic-focusing manifolds, 3D printing</p>
+					<p>Arduino, Python, MATLAB, trans-impedance amplifiers, laser diodes, aspheric lenses, capillaries, hydrodynamic-focusing manifolds, 3D printing</p>
 					<p class="tags">DOCUMENTATION</p>
 					<a href="../documents/flow-cytometer/01_Raw_Voltage.pdf" target="_blank">Raw Voltage</a>
 					<a href="../documents/flow-cytometer/02_Mean_Subtracted.pdf" target="_blank">Mean Subtracted</a>
@@ -86,10 +86,15 @@
 				</div>
 				<div class="project-sections">
 					<h3>Project overview</h3>
-					<p>This project was created for my <i>Spacecraft Design II</i> course, AERO4842. The term project was to design and develop a prototype instrument to do some form of signal processing on or below the surface of Europa. It is theorized that there is a salty ocean below Europa's subsurface crust, which could potentially be home to extra-terrestrial organisms. I decided to do something unique, designing and creating a flow cytometer that could analyze a sample of Europan ocean water to detect micro-organisms and search for potential life.</p>
+					<p>A custom designed flow cytometer to detect live micro-organisms in a fluid sample, and differentiate them from abiotic particles. This project was designed and developed for my <i>Spacecraft Design II</i> course, AERO4842.</p>
 
 					<h3>Project objectives</h3>
-					<p>Flow cytometers are used to detect and identify cells in a fluid sample. This concept can be used as an extraterrestrial payload on a mission to Europa, attempting to detect and differentiate live micro-organisms from abiotic particles under Europa's surface. Flow cytometers combine three different physics concepts:</p>
+					<p>The main goal of the course project is to design and develop a prototype instrument, capable of doing some form of signal processing on or below Europa's surface. It is hypothesized that there is a vast saltwater ocean below Europa's crust, which could be home to extraterrestrial organisms.</p>
+					<br>
+					<p>For my project, I decided to design a flow cytometer, aiming to search for Europan life by analyzing fluid samples for micro-organisms.</p>
+
+					<h3>Design & development</h3>
+					<p>The flow cytometer can be broken down into three main sub-systems:</p>
 					<br>
 					<ul>
 						<li>Optics</li>
@@ -97,15 +102,34 @@
 						<li>Electronics</li>
 					</ul>
 					<br>
-					<p>The biggest challenge with this project is the limited scope and time constraints. Flow cytometers require an extremely high degree of precision when aligning the optical components, a result of trying to detect particles as small as tens of microns.</p>
-
-					<h3>Design & development</h3>
-					<p>Lorem ipsum...</p>
-
-					<iframe class="yt-embed" src="https://www.youtube.com/embed/O-qgRhuLuS4?si=-Me-J-FTC9UUieUK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+					<p>The optics system contains the laser and photodiodes (PD), as well as the focusing and collection lenses. The fluidics system consists of a square-bore capillary (the interrogation region), a custom 3D printed hydrodynamic focusing manifold, fluid reservoirs, and microfluidic tubing. The electronics system contains all the electronics needed to operate the flow cytometer and read and process the signals, such as the trans-impedance amplifier (TIA) circuits, laser circuit, and Arduino with a built-in analog-to-digital converter (ADC). The systems were designed and constructed individually and assembled into the final device.</p>
+					<br>
+					<p>The frame that houses all of the above components was assembled using whatever materials I had lying around. It's primarily leftover lumber I had from a previous project, with a few holes drilled in the side and top panels to accomodate the optics rail and fluid reservoirs.</p>
+					<br>
+					<p>All of the optical components sit on a 3D printed PLA rail, permitting single-axis translational motion, which is important for adjusting the focal lengths to focus the laser and collect the scattered light. The laser sits in a 3D printed TPU enclosure, right behind the aspheric lens used to focus the collimated laser beam into a tiny point. The scattered light is then collected along two axes: the front scatter is collected directly in front of the laser, and the side scatter is collected perpendicular to the laser beam. The scattered light is collected with plano-convex (PCX) lenses, so that the diverging light rays may be focused onto the photodiodes for light collection. Additionally, the front scatter rail includes a 3D printed TPU beamstop to block the majority of the incoming incident laser beam, otherwise this would saturate the photodiode.</p>
+					<br>
+					<img src="../assets/flow-cytometer/laser_diode.jpg" alt="Laser diode and aspheric lens unit">
+					<br>
+					<p>The fluidics components start with the dual reservoirs at the top of the frame. One reservoir stores the sample fluid, and the other stores a sheath fluid. The reservoirs are placed on top as the fluid flow is gravity-fed. Microtubing delivers the fluid to a custom 3D printed hydrodynamic focusing manifold. This component focuses the incoming sample fluid stream, which confines it to the center of the flow. This is done by introducing a sheath fluid perpendicular to the sample fluid flow. The focused sample fluid then flows through a 200 μm inner-diameter square-bore capillary made of borosilicate glass. This is where the laser shines through, illuminating the center of the channel where cells will pass through, which then scatters the light. The fluid is then dumped into a waste reservoir at the bottom.</p>
+					<br>
+					<p>The electronics consist of a few different circuits. The laser diode is powered by a 9V DC battery connected to a 5V linear regulator circuit to step-down the voltage. The photodiode circuits are soldered onto perfboards, and attached directly to the optics rail via 3D printed TPU mounts, such that their positions can be adjusted. The circuit consists of the photodiode and a TIA that converts the small PD output currents into larger, measurable output voltages. These output voltages are then sent to the Arduino that has a built in ADC.</p>
+					<br>
+					<img src="../assets/flow-cytometer/apparatus.jpg" alt="Flow cytometer apparatus">
+					<br>
+					<p>The Arduino then reads the input voltages, sending them to the connected PC via USB as a series of bytes. These bytes are read by a Python script to log them in a .csv file. These .csv files are then read by a MATLAB script to process the data and generate figures.</p>
 
 					<h3>Results</h3>
-					<p>Lorem ipsum...</p>
+					<p>As part of the project requirements, I created a short video outlining my work. The video was uploaded to YouTube:</p>
+					<br>
+					<iframe class="yt-embed" src="https://www.youtube.com/embed/O-qgRhuLuS4?si=-Me-J-FTC9UUieUK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+					<br>
+					<p>Along with the video, I wrote a <a href="../documents/flow-cytometer/AERO4842_FlowCytometer_GC.pdf" target="_blank">brief report</a> that goes into far more detail, with all of the schematics, CAD drawings, and code attached in the Appendix. I conducted 5 different tests using the flow cytometer. One with the laser off and no fluid, one with the laser on and no fluid, one with an undiluted water kefir sample, one with distilled water, and one with diluted kefir. If you aren't aware, water kefir is a probiotic beverage that's made by fermenting sugar water with water kefir grains. This is what I used for the samples testing for particle-detection. Of the 5 tests that I conducted, several figures were generated and I discuss them in more detail in the report, to keep things short I've attached one of the plots below, showing the magnified voltages of the different tests.</p>
+					<br>
+					<img src="../assets/flow-cytometer/magnified_signals.png" alt="Magnified signals flow cytometer test results">
+					<br>
+					<p>What we want to look for here are large, noticeable voltage spikes in the sample fluids containing the live bacterial cultures, corresponding to the photodiodes picking up the scattered light. Ultimately, it's a little difficult to come to any firm conclusions with the data I collected, more tests would have to be done, however due to time constraints I wasn't able to do any further testing. Some of the results showed potential for the flow cytometer to be able to detect particles.</p>
+					<br>
+					<p>The main issue with the design is the lack of precision. Due to the incredibly small size of the particles to detect (on the order of microns), a high degree of precision becomes a necessity if you want to obtain accurate readings. Getting that kind of precision with the tools and time I had available was simply not possible, however I still think the project did quite well. Working on this project allowed me to work with lasers and lenses, op-amps and TIAs, and analog-to-digital conversion.</p>
 				</div>
 			</section>
 			<hr class="section-break"/>
