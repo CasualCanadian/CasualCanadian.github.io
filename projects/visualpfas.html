@@ -75,7 +75,43 @@
 					<p>C#, .NET, ArcGIS, Visual Studio</p>
 				</div>
 				<div class="project-sections">
-					<p>Under construction...</p>
+					<h3>Project overview</h3>
+					<p>A desktop application that visualizes site data to create simple, easy-to-read figures.</p>
+
+					<h3>Project objective</h3>
+					<p>Sample data that comes from sites are usually reported in long tables that are hard to read. Even for an expert it can take a while to sift through all the data to search for a result. VisualPFAS aims to create simple graphics with this data, making it easier for anyone, from experts to stakeholders, to see trends and identify results in the data.</p>
+
+					<h3>Design & development</h3>
+					<p>VisualPFAS uses .NET and is programmed in C#. It implements the model-view-viewmodel (MVVM) architecture to improve maintainability and scalability. As of right now, there are four main things you can do with VisualPFAS. You can import and customize map layers that serve as a base-layer for data graphics, and there are three different ways to visualize the data: radial diagrams, bar charts, and symbol (heat) maps.</p>
+					<br>
+					<p>VisualPFAS provides several different options for customizing the basemap. You can change the page format, title, map axes, and more. Each map layer that is imported can also be customized, such as changing the line thickness and the color of layer elements. Right now, VisualPFAS accepts .bln, .dxf, and .shp file imports. The map extents are typically automatically adjusted to fit all of the map layers, however custom extents can also be selected to show a smaller region on the map. Maps can also be exported as several different file types.</p>
+					<br>
+					<p>Radial diagrams are one way to visualize the data. There are plenty of customization options for each radial diagram, from changing the appearance of the diagram itself to selecting chemicals for each axis to adjusting the range of values on each axis. Once a radial diagram file has been created, it can be loaded onto a basemap, and the results will be plotted using data from the imported database. This creates powerful visuals that are easy to understand, and it only takes a matter of minutes.</p>
+					<br>
+					<img src="../assets/visualpfas/rd_legend.png" alt="Radial diagram legend">
+					<br>
+					<p>Bar charts work similarly to the radial diagrams, however instead of having several radial axes representing the data, concentrations occupy a bar of fixed height, with their fractions adjusting according to the overall composition at that location. As with the radial diagrams, there are plenty of customization options for the bar charts. Once a bar chart is created, it can be added to a basemap in the same way as the radial diagrams, as their interfaces are almost identical.</p>
+					<br>
+					<img src="../assets/visualpfas/bar_legend.png" alt="Bar chart legend">
+					<br>
+					<p>Finally, symbol maps are the latest addition, and can be used to create heat maps on a basemap. The intervals must be defined by the user, then it can be loaded onto the basemap to overlay the symbols according to the data, making it easy to identify which locations have high concentrations of specific chemicals.</p>
+					<br>
+					<img src="../assets/visualpfas/symbol_legend.png" alt="Symbol legend">
+					<br>
+					<p>All of these files live in projects that can be created in the app. You can create different projects for different sites, making it easy to switch back and forth. The data is currently imported as .csv and .xlsx files. Once the data has been imported, it is saved in the project until a new set of data is imported.</p>
+
+					<h3>Results</h3>
+					<p>Several different types of figures can be generated with VisualPFAS with a variety of different file types. The following image shows a .png export of a radial diagram map:</p>
+					<br>
+					<img src="../assets/visualpfas/rd_map.png" alt="Radial diagram map">
+					<br>
+					<p>This image shows the same map but with bar charts overlayed on top:</p>
+					<br>
+					<img src="../assets/visualpfas/bar_map.png" alt="Bar chart map">
+					<br>
+					<p>There are several different ways to use VisualPFAS that make visualizing data a breeze. One thing we are working on right now is figuring out a way to connect to a proper database, so that a new one does not need to be loaded for each project, making use substantially simpler.</p>
+					<br>
+					<p>As of right now, VisualPFAS is used exclusively as an internal tool to generate figures for clients. This is also probably the longest project I've worked on to date, so there is a lot of code to maintain.</p>
 				</div>
 			</section>
 			<hr class="section-break"/>

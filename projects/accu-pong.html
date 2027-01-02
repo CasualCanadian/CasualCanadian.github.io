@@ -3,7 +3,7 @@
 	<meta charset="UTF-8">
 	<meta name="description" content="Europa flow cytometer project">
 	<meta name="author" content="Gabriel Carey">
-	<meta name="keywords" content="Engineering, Projects, Gabriel Carey, Electronics, Accupong, AERO2001">
+	<meta name="keywords" content="Engineering, Projects, Gabriel Carey, Electronics, Accupong, AERO2001, OpenCV">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 	<link rel="stylesheet" href="../styles/stylesheet.css">
@@ -72,10 +72,33 @@
 					<p class="tags">CONCEPTS</p>
 					<p>Electronics, computer vision</p>
 					<p class="tags">TOOLS & TECHNOLOGIES</p>
-					<p>Raspberry PI, Python, OpenCV, 3D printing</p>
+					<p>Raspberry Pi, Python, OpenCV, 3D printing</p>
 				</div>
 				<div class="project-sections">
-					<p>Under construction...</p>
+					<h3>Project overview</h3>
+					<p>A device capable of transferring a ping-pong ball from the ground into a red solo cup in under 5 seconds.</p>
+
+					<h3>Project objective</h3>
+					<p>This project was designed for my 2nd year aerospace graphical design course. The goal was to design a mechanical device capable of transporting a ping-pong ball into a red solo cup in under 5 seconds, from as long a distance as possible. The main requirements are as follows:</p>
+					<br>
+					<ul>
+						<li>The ball must be in contact with the ground before starting</li>
+						<li>The ball must delivered to a red solo cup in under 5 seconds</li>
+						<li>The minimum distance is 5 feet</li>
+						<li>Each group has 3 attempts</li>
+					</ul>
+
+					<h3>Design & development</h3>
+					<p>To solve the design challenge, our team decided to design a type-of RC car that would start at a distance, pick up the ball, drive to the target, and release the ball. The car would be automatically controlled by a Raspberry Pi running OpenCV, that would scan a line on the ground to maintain its trajectory. The camera would then detect the cup, decelerating the car before getting close enough to the ball, such that it would stop directly over it and release the ball. Since the ball must touch the floor before starting, we designed a slit on the bottom of the lift so that it would be in contact with the ground. When the time started, the car would accelerate as the lift ascends. The lift would be controlled by a string attached to a pulley, that would be winded up by a stepper motor.</p>
+					<br>
+					<p>The front wheels are powered by DC motors that are driven by an H-bridge. There are two power sources on-board: a 2200mAh 3s LiPo to power the main circuit, and a mobile 12v power supply to power the Raspberry Pi running the python script and OpenCV.</p>
+
+					<h3>Results</h3>
+					<p>The following video shows the accu-pong car driving up to a target:</p>
+					<br>
+					<iframe class="yt-embed" src="https://www.youtube.com/embed/ITdYXv3BNMY?si=LegZW68_hsK8zC7N" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+					<br>
+					<p>Ultimately this project ending up failing as I took on the brunt of the work in a group of 5 people and I ended up running out of time. Had I been given more time and resources I do believe this could have been one of the more competitive designs, the scope was just a little too big given the limited timeframe and support that I had.</p>
 				</div>
 			</section>
 			<hr class="section-break"/>
