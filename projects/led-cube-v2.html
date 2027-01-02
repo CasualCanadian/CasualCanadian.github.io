@@ -64,18 +64,48 @@
 				<div class="project-details">
 					<hr/>
 					<p class="tags">DATE</p>
-					<p>2025</p>
+					<p>2026</p>
 					<p class="tags">FIELD</p>
 					<p>Electronics</p>
 					<p class="tags">CONCEPTS</p>
-					<p>Multiplexing</p>
+					<p>LED cube multiplexing</p>
 					<p class="tags">TOOLS & TECHNOLOGIES</p>
 					<p>Arduino, 3D printing</p>
 					<p class="tags">DOCUMENTATION</p>
 					<a href="https://github.com/CasualCanadian/led-cube" target="_blank">GitHub repository</a>
 				</div>
 				<div class="project-sections">
-					<p>Under construction...</p>
+					<h3>Project overview</h3>
+					<p>This 4x4x4 LED cube is an improved design to the <a href="led-cube-v1.html">first LED cube</a> I created several years prior. It includes the following improvements:</p>
+					<br>
+					<ul>
+						<li>3D printed PLA/acrylic enclosure</li>
+						<li>More condensed form factor</li>
+						<li>Rotary encoder for animation switching</li>
+						<li>128x64 I2C OLED display (not yet implemented)</li>
+						<li>Several new animations</li>
+					</ul>
+
+					<h3>Project objective</h3>
+					<p>I started this project shortly after I finished my first LED cube, as I wanted to make improvements to the design and do a better job with the soldering and aligning the LEDs. This cube also includes several improvements to the design, implementing a few new QoL features.</p>
+
+					<h3>Design & development</h3>
+					<p>The main cube design and wiring is identical to that of the my first cube, which is explained in more detail <a href="led-cube-v1.html">here</a>. The biggest change is the addition of a 3D printed enclosure. The main purpose of this addition is to protect the delicate cube from deformation, as well as housing all of the electronics. The design is also modular so it's easy to remove and swap out components.</p>
+					<br>
+					<img src="../assets/led-cube/testing.jpg" alt="Testing LED cube">
+					<br>
+					<p>When I created the first cube, I didn't have access to a 3D printer so I needed to solder all of the layers without any support or guides. Once I got a 3D printer I was able to print 3-dimensional layer guides, so that I could stack the layers evenly. If you look at the previous cube, it was slightly elongated and looked more like a rectangular prism. Thanks to the 3D printed layer guides this cube looks like an actual cube.</p>
+					<br>
+					<p>The enclosure has three parts: the base, baseplate, and top enclosure. The base contains all of the electronics, including an opening for inserting a USB cable into the Arduino Nano's USB port. It also has several slots for mounting the rotary encoder, OLED display, 12v DC input power jack, and the power button. The cube is mounted directly onto the baseplate shown above. The baseplate snaps to the base using magnets, so it can easily be added/removed to access the electronics. The top enclosure uses a 3D printed frame to support the 5 faces of acrylic sheets that protect the cube. One of the problems I ran into with the previous design was that the copper wires were flimsly and prone to deformation, so this was a necessary addition.</p>
+					<br>
+					<p>The other additions include some new electronics for QoL improvements. I replaced the wireless IR receiver and remote combo with a rotary encoder to switch between the different animations. I also added a 128x64 OLED display, although it is mounted to the base it's not interfaced with the Arduino. During testing I wasn't able to get the display to work, so it may be a result of faulty hardware. My original plan was to show the name of the current animation on the display.</p>
+
+					<h3>Results</h3>
+					<p>The following video shows off the different animations that I programmed for the cube:</p>
+					<br>
+					<iframe class="yt-embed" src="https://www.youtube.com/embed/EtUttFs7oic?si=Og_3ANUHPH40xLUt" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+					<br>
+					<p>This cube was a major improvement to my first cube, primarily due to my improved soldering skills and the 3D printed layer guides I used to stack the layers on top of one another, aligning them all nicely. The Arduino can now also be powered by the 12v DC input jack, allowing it be plugged into a wall and not requiring a PC for power. The only issue with the cube is the non-functioning OLED display, although this could be resolved by procuring new hardware.</p>
 				</div>
 			</section>
 			<hr class="section-break"/>

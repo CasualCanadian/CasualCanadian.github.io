@@ -578,6 +578,54 @@ section.similar-projects
 	margin-top: 5em;
 }
 
+table
+{
+	color: var(--secondary-text-color);
+}
+
+.table-container
+{
+	margin-top: 2em;
+	display: flex;
+	justify-content: center;
+}
+
+.project-sections table
+{
+	width: 70%;
+	border-collapse: collapse;
+}
+
+.aiaa-req th, .aiaa-req td
+{
+	width: 50%;
+	justify-content: center;
+}
+
+.aiaa-req tr
+{
+	border-top: 1px solid #FFFFFF;
+	border-bottom: 1px solid #FFFFFF;
+}
+
+.aiaa-req td
+{
+	font-size: 0.9em;
+}
+
+th
+{
+	font-size: 1.1em;
+	letter-spacing: 0.1em;
+}
+
+th, td
+{
+	text-align: center;
+	padding: 0.5em 0.8em 0.5em 0.8em;
+	line-height: 1.5em;
+}
+
 .yt-embed
 {
 	width: 100%;
